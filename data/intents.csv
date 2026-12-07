@@ -1,0 +1,217 @@
+intent,text
+greeting,hi
+greeting,hello
+greeting,hey
+greeting,good morning
+greeting,good evening
+greeting,hello there
+greeting,hi shopassist
+greeting,hey there
+greeting,how are you
+greeting,hi I need some help
+
+product_search,show me products
+product_search,what products do you have
+product_search,show me some products
+product_search,I want to see products
+product_search,what can I buy
+product_search,show available products
+product_search,show me products available
+product_search,what do you sell
+product_search,show your products
+product_search,I want to browse products
+
+product_filter,phones under 20000
+product_filter,show phones below 20000
+product_filter,laptops under 60000
+product_filter,products below 10000
+product_filter,show products under 30000
+product_filter,I need a phone less than 25000
+product_filter,show smartphones below 20000
+product_filter,find laptops below 50000
+product_filter,show headphones under 5000
+product_filter,I want a tablet below 30000
+product_filter,show products cheaper than 15000
+product_filter,find phones under 30000
+
+brand_search,show Samsung phones
+brand_search,find Samsung products
+brand_search,show Apple phones
+brand_search,show Redmi phones
+brand_search,I want OnePlus phones
+brand_search,find Sony headphones
+brand_search,show Xiaomi products
+brand_search,find Realme phones
+brand_search,show Motorola products
+brand_search,I want Samsung products
+brand_search,find OnePlus products
+brand_search,show Apple products
+
+category_search,show laptops
+category_search,show smartphones
+category_search,show headphones
+category_search,I need a laptop
+category_search,show me mobile phones
+category_search,what headphones do you have
+category_search,show tablets
+category_search,show cameras
+category_search,show smartwatches
+category_search,show monitors
+category_search,show televisions
+category_search,I want a gaming product
+
+product_details,tell me about Galaxy 769
+product_details,show Galaxy 769 details
+product_details,what are the specifications
+product_details,tell me more about this phone
+product_details,give me product details
+product_details,show product information
+product_details,what are the details of this product
+product_details,tell me about this product
+product_details,show specifications
+product_details,what features does this product have
+
+price_search,what is the price of Galaxy 769
+price_search,how much does Galaxy 769 cost
+price_search,what does this phone cost
+price_search,tell me the price
+price_search,how much is this product
+price_search,what is the cost
+price_search,how much does this cost
+price_search,tell me how much it costs
+price_search,what is the product price
+price_search,show me the price
+
+best_product,which phone has the best rating
+best_product,what is the best phone
+best_product,show the top rated phone
+best_product,which product is best
+best_product,which laptop has the highest rating
+best_product,what is the highest rated product
+best_product,show me the best rated phone
+best_product,which is the top rated laptop
+best_product,find the highest rated product
+best_product,which product has the best rating
+
+compare_products,compare Samsung and Redmi
+compare_products,compare these phones
+compare_products,compare Galaxy 769 and iPhone 614
+compare_products,which is better between these products
+compare_products,compare two phones
+compare_products,compare these products
+compare_products,compare two laptops
+compare_products,compare Samsung and Apple
+compare_products,compare these two phones
+compare_products,I want to compare products
+
+recommend_product,recommend a phone
+recommend_product,suggest a smartphone
+recommend_product,which phone should I buy
+recommend_product,give me a recommendation
+recommend_product,suggest a good laptop
+recommend_product,what phone do you recommend
+recommend_product,recommend a laptop
+recommend_product,suggest a good phone
+recommend_product,what should I buy
+recommend_product,help me choose a phone
+recommend_product,which laptop should I buy
+recommend_product,can you recommend a product
+
+add_to_cart,add this to my cart
+add_to_cart,add this product
+add_to_cart,I want to buy this
+add_to_cart,put this in my cart
+add_to_cart,add Galaxy 769 to cart
+add_to_cart,add this item to cart
+add_to_cart,I want this product
+add_to_cart,buy this product
+add_to_cart,put this item in my cart
+add_to_cart,add the product to my cart
+
+remove_from_cart,remove this from my cart
+remove_from_cart,remove the product
+remove_from_cart,delete this from cart
+remove_from_cart,I don't want this product
+remove_from_cart,remove this item
+remove_from_cart,delete this product from my cart
+remove_from_cart,take this out of my cart
+remove_from_cart,remove the item
+remove_from_cart,I want to remove this product
+remove_from_cart,delete this item
+
+view_cart,show my cart
+view_cart,open my cart
+view_cart,what is in my cart
+view_cart,show cart items
+view_cart,display my shopping cart
+view_cart,view my cart
+view_cart,show the items in my cart
+view_cart,what products are in my cart
+view_cart,open shopping cart
+view_cart,check my cart
+
+cart_total,how much is my cart
+cart_total,what is the total
+cart_total,tell me my cart total
+cart_total,how much do I need to pay
+cart_total,what is the total price
+cart_total,show cart total
+cart_total,how much is everything
+cart_total,what do I have to pay
+cart_total,calculate my cart total
+cart_total,what is the total amount
+
+place_order,place my order
+place_order,checkout
+place_order,I want to checkout
+place_order,confirm my order
+place_order,buy the items in my cart
+place_order,place the order
+place_order,I want to place an order
+place_order,complete my purchase
+place_order,proceed to checkout
+place_order,buy everything in my cart
+
+order_status,where is my order
+order_status,check my order
+order_status,what is my order status
+order_status,track my order
+order_status,show order status
+order_status,where is my package
+order_status,track my package
+order_status,has my order been shipped
+order_status,check my order status
+order_status,where is my package now
+
+cancel_order,cancel my order
+cancel_order,I want to cancel my order
+cancel_order,cancel the order
+cancel_order,I don't want my order
+cancel_order,cancel my purchase
+cancel_order,I want to cancel my purchase
+cancel_order,please cancel my order
+cancel_order,can I cancel my order
+cancel_order,delete my order
+cancel_order,I don't want the order anymore
+
+help,what can you do
+help,help me
+help,how does this work
+help,what are your features
+help,how can you help me
+help,what can I ask you
+help,what can you help me with
+help,how do I use this chatbot
+help,tell me what you can do
+help,what services do you provide
+
+goodbye,bye
+goodbye,goodbye
+goodbye,see you
+goodbye,see you later
+goodbye,talk to you later
+goodbye,bye shopassist
+goodbye,thanks bye
+goodbye,I am leaving
+goodbye,have a good day
+goodbye,that's all

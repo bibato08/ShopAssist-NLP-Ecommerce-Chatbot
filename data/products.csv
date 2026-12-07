@@ -1,0 +1,801 @@
+product_id,product_name,brand,category,price,discount,rating,stock,description,ram,storage,color
+1,iPhone 859,Apple,Smartphone,64300.0,9.0,3.9,99,"Apple iPhone 859 smartphone with modern design, reliable performance and high quality.",16GB,64GB,Black
+2,Oppo Reno 130,Oppo,Smartphone,27100.0,21.0,3.8,82,"Oppo Oppo Reno 130 smartphone with modern design, reliable performance and high quality.",16GB,128GB,Black
+3,Oppo Reno 559,Oppo,Smartphone,64900.0,5.0,4.7,25,"Oppo Oppo Reno 559 smartphone with modern design, reliable performance and high quality.",8GB,256GB,Silver
+4,OnePlus Nord 881,OnePlus,Smartphone,76900.0,17.0,3.7,17,"OnePlus OnePlus Nord 881 smartphone with modern design, reliable performance and high quality.",8GB,1TB,Blue
+5,Realme 847,Realme,Smartphone,102000.0,17.0,4.3,15,"Realme Realme 847 smartphone with modern design, reliable performance and high quality.",8GB,1TB,Gray
+6,Vivo V 821,Vivo,Smartphone,22200.0,12.0,3.6,42,"Vivo Vivo V 821 smartphone with modern design, reliable performance and high quality.",6GB,64GB,Black
+7,Oppo A 564,Oppo,Smartphone,82700.0,16.0,3.7,31,"Oppo Oppo A 564 smartphone with modern design, reliable performance and high quality.",4GB,1TB,Blue
+8,OnePlus Nord 267,OnePlus,Smartphone,102600.0,25.0,4.1,93,"OnePlus OnePlus Nord 267 smartphone with modern design, reliable performance and high quality.",6GB,256GB,Gray
+9,Galaxy A 941,Samsung,Smartphone,14500.0,17.0,4.7,39,"Samsung Galaxy A 941 smartphone with modern design, reliable performance and high quality.",6GB,1TB,Black
+10,Vivo V 771,Vivo,Smartphone,110200.0,25.0,4.1,63,"Vivo Vivo V 771 smartphone with modern design, reliable performance and high quality.",8GB,128GB,White
+11,Xiaomi 674,Xiaomi,Smartphone,118300.0,23.0,3.9,59,"Xiaomi Xiaomi 674 smartphone with modern design, reliable performance and high quality.",12GB,256GB,Gray
+12,Redmi Note 621,Xiaomi,Smartphone,109000.0,6.0,3.6,19,"Xiaomi Redmi Note 621 smartphone with modern design, reliable performance and high quality.",6GB,512GB,White
+13,iPhone 490,Apple,Smartphone,103800.0,22.0,4.3,6,"Apple iPhone 490 smartphone with modern design, reliable performance and high quality.",16GB,256GB,Black
+14,Vivo V 400,Vivo,Smartphone,97000.0,5.0,3.7,97,"Vivo Vivo V 400 smartphone with modern design, reliable performance and high quality.",16GB,128GB,Blue
+15,iPhone 961,Apple,Smartphone,111900.0,9.0,4.4,52,"Apple iPhone 961 smartphone with modern design, reliable performance and high quality.",16GB,1TB,White
+16,Galaxy M 600,Samsung,Smartphone,11900.0,16.0,3.7,44,"Samsung Galaxy M 600 smartphone with modern design, reliable performance and high quality.",4GB,128GB,White
+17,iPhone 849,Apple,Smartphone,107500.0,29.0,4.7,73,"Apple iPhone 849 smartphone with modern design, reliable performance and high quality.",6GB,512GB,White
+18,OnePlus 640,OnePlus,Smartphone,94600.0,22.0,4.9,98,"OnePlus OnePlus 640 smartphone with modern design, reliable performance and high quality.",8GB,512GB,White
+19,Vivo Y 629,Vivo,Smartphone,100400.0,12.0,3.7,13,"Vivo Vivo Y 629 smartphone with modern design, reliable performance and high quality.",4GB,1TB,Blue
+20,Xiaomi 325,Xiaomi,Smartphone,9400.0,25.0,3.6,12,"Xiaomi Xiaomi 325 smartphone with modern design, reliable performance and high quality.",4GB,64GB,White
+21,Vivo V 626,Vivo,Smartphone,56700.0,20.0,3.9,32,"Vivo Vivo V 626 smartphone with modern design, reliable performance and high quality.",6GB,1TB,Gray
+22,Moto G 903,Motorola,Smartphone,104800.0,11.0,4.7,17,"Motorola Moto G 903 smartphone with modern design, reliable performance and high quality.",12GB,256GB,Black
+23,Oppo A 578,Oppo,Smartphone,19000.0,25.0,4.5,17,"Oppo Oppo A 578 smartphone with modern design, reliable performance and high quality.",12GB,256GB,Black
+24,iPhone 296,Apple,Smartphone,46900.0,9.0,4.3,59,"Apple iPhone 296 smartphone with modern design, reliable performance and high quality.",8GB,512GB,White
+25,Redmi Note 553,Xiaomi,Smartphone,28000.0,22.0,3.6,6,"Xiaomi Redmi Note 553 smartphone with modern design, reliable performance and high quality.",6GB,128GB,Black
+26,Oppo A 592,Oppo,Smartphone,51700.0,6.0,4.8,26,"Oppo Oppo A 592 smartphone with modern design, reliable performance and high quality.",4GB,512GB,Silver
+27,Realme Narzo 392,Realme,Smartphone,94600.0,28.0,4.5,76,"Realme Realme Narzo 392 smartphone with modern design, reliable performance and high quality.",6GB,128GB,Silver
+28,Realme 159,Realme,Smartphone,119000.0,15.0,3.6,12,"Realme Realme 159 smartphone with modern design, reliable performance and high quality.",16GB,512GB,Black
+29,OnePlus Nord 620,OnePlus,Smartphone,24400.0,7.0,4.8,81,"OnePlus OnePlus Nord 620 smartphone with modern design, reliable performance and high quality.",6GB,512GB,Black
+30,iPhone 692,Apple,Smartphone,16100.0,18.0,4.4,89,"Apple iPhone 692 smartphone with modern design, reliable performance and high quality.",16GB,1TB,Gray
+31,Vivo Y 309,Vivo,Smartphone,72300.0,17.0,3.9,21,"Vivo Vivo Y 309 smartphone with modern design, reliable performance and high quality.",12GB,256GB,Blue
+32,iPhone 569,Apple,Smartphone,28400.0,11.0,3.6,69,"Apple iPhone 569 smartphone with modern design, reliable performance and high quality.",6GB,256GB,Blue
+33,iPhone 478,Apple,Smartphone,66300.0,22.0,3.7,95,"Apple iPhone 478 smartphone with modern design, reliable performance and high quality.",16GB,1TB,Blue
+34,Galaxy M 779,Samsung,Smartphone,29200.0,9.0,4.9,38,"Samsung Galaxy M 779 smartphone with modern design, reliable performance and high quality.",4GB,1TB,Black
+35,OnePlus 388,OnePlus,Smartphone,51100.0,11.0,4.6,92,"OnePlus OnePlus 388 smartphone with modern design, reliable performance and high quality.",16GB,512GB,Blue
+36,Realme 194,Realme,Smartphone,94700.0,6.0,4.7,5,"Realme Realme 194 smartphone with modern design, reliable performance and high quality.",6GB,256GB,Blue
+37,OnePlus 664,OnePlus,Smartphone,95500.0,8.0,4.3,14,"OnePlus OnePlus 664 smartphone with modern design, reliable performance and high quality.",16GB,64GB,White
+38,Vivo V 540,Vivo,Smartphone,34100.0,16.0,3.6,10,"Vivo Vivo V 540 smartphone with modern design, reliable performance and high quality.",6GB,128GB,Blue
+39,iPhone 898,Apple,Smartphone,91200.0,28.0,5.0,24,"Apple iPhone 898 smartphone with modern design, reliable performance and high quality.",6GB,128GB,White
+40,Oppo Reno 283,Oppo,Smartphone,76000.0,18.0,4.7,90,"Oppo Oppo Reno 283 smartphone with modern design, reliable performance and high quality.",8GB,128GB,White
+41,iPhone 993,Apple,Smartphone,15900.0,12.0,4.8,30,"Apple iPhone 993 smartphone with modern design, reliable performance and high quality.",8GB,256GB,Silver
+42,Redmi Note 124,Xiaomi,Smartphone,47500.0,13.0,4.1,13,"Xiaomi Redmi Note 124 smartphone with modern design, reliable performance and high quality.",8GB,1TB,Blue
+43,Oppo A 128,Oppo,Smartphone,31600.0,13.0,4.8,27,"Oppo Oppo A 128 smartphone with modern design, reliable performance and high quality.",8GB,64GB,Gray
+44,iPhone 453,Apple,Smartphone,72200.0,21.0,4.2,19,"Apple iPhone 453 smartphone with modern design, reliable performance and high quality.",16GB,128GB,Silver
+45,Realme 825,Realme,Smartphone,97300.0,30.0,3.5,73,"Realme Realme 825 smartphone with modern design, reliable performance and high quality.",8GB,512GB,White
+46,iPhone 738,Apple,Smartphone,72200.0,8.0,4.5,97,"Apple iPhone 738 smartphone with modern design, reliable performance and high quality.",16GB,256GB,Blue
+47,Oppo A 512,Oppo,Smartphone,68500.0,11.0,4.3,58,"Oppo Oppo A 512 smartphone with modern design, reliable performance and high quality.",6GB,1TB,Silver
+48,Realme Narzo 661,Realme,Smartphone,8000.0,11.0,4.0,60,"Realme Realme Narzo 661 smartphone with modern design, reliable performance and high quality.",16GB,256GB,Gray
+49,Moto Edge 552,Motorola,Smartphone,51700.0,30.0,4.3,99,"Motorola Moto Edge 552 smartphone with modern design, reliable performance and high quality.",4GB,256GB,White
+50,Vivo V 938,Vivo,Smartphone,56100.0,12.0,4.5,30,"Vivo Vivo V 938 smartphone with modern design, reliable performance and high quality.",4GB,64GB,White
+51,Redmi 725,Xiaomi,Smartphone,22900.0,25.0,4.2,78,"Xiaomi Redmi 725 smartphone with modern design, reliable performance and high quality.",12GB,512GB,White
+52,Oppo Reno 251,Oppo,Smartphone,9100.0,29.0,4.8,18,"Oppo Oppo Reno 251 smartphone with modern design, reliable performance and high quality.",6GB,128GB,Silver
+53,Moto G 670,Motorola,Smartphone,59000.0,8.0,4.9,63,"Motorola Moto G 670 smartphone with modern design, reliable performance and high quality.",12GB,1TB,White
+54,Vivo Y 727,Vivo,Smartphone,111300.0,22.0,4.1,62,"Vivo Vivo Y 727 smartphone with modern design, reliable performance and high quality.",12GB,512GB,White
+55,Realme 960,Realme,Smartphone,64700.0,21.0,4.6,67,"Realme Realme 960 smartphone with modern design, reliable performance and high quality.",8GB,512GB,White
+56,iPhone 340,Apple,Smartphone,63600.0,22.0,4.0,15,"Apple iPhone 340 smartphone with modern design, reliable performance and high quality.",6GB,128GB,White
+57,Oppo Reno 823,Oppo,Smartphone,51800.0,18.0,3.6,47,"Oppo Oppo Reno 823 smartphone with modern design, reliable performance and high quality.",12GB,512GB,Gray
+58,Galaxy A 952,Samsung,Smartphone,94000.0,29.0,4.1,79,"Samsung Galaxy A 952 smartphone with modern design, reliable performance and high quality.",16GB,512GB,Black
+59,Moto G 460,Motorola,Smartphone,69100.0,18.0,4.6,73,"Motorola Moto G 460 smartphone with modern design, reliable performance and high quality.",16GB,128GB,Gray
+60,Moto G 379,Motorola,Smartphone,97200.0,17.0,4.2,48,"Motorola Moto G 379 smartphone with modern design, reliable performance and high quality.",6GB,512GB,Silver
+61,OnePlus Nord 503,OnePlus,Smartphone,13500.0,18.0,3.6,22,"OnePlus OnePlus Nord 503 smartphone with modern design, reliable performance and high quality.",6GB,64GB,Silver
+62,Realme Narzo 435,Realme,Smartphone,51300.0,15.0,4.2,53,"Realme Realme Narzo 435 smartphone with modern design, reliable performance and high quality.",12GB,256GB,Blue
+63,iPhone 119,Apple,Smartphone,118400.0,16.0,3.6,33,"Apple iPhone 119 smartphone with modern design, reliable performance and high quality.",4GB,64GB,Black
+64,Redmi Note 959,Xiaomi,Smartphone,12100.0,12.0,4.4,21,"Xiaomi Redmi Note 959 smartphone with modern design, reliable performance and high quality.",4GB,1TB,Silver
+65,Redmi 816,Xiaomi,Smartphone,60400.0,10.0,4.7,82,"Xiaomi Redmi 816 smartphone with modern design, reliable performance and high quality.",4GB,128GB,Gray
+66,Realme 692,Realme,Smartphone,13200.0,23.0,4.9,91,"Realme Realme 692 smartphone with modern design, reliable performance and high quality.",12GB,128GB,Silver
+67,iPhone 204,Apple,Smartphone,69700.0,24.0,4.8,20,"Apple iPhone 204 smartphone with modern design, reliable performance and high quality.",4GB,256GB,Gray
+68,Oppo A 170,Oppo,Smartphone,111600.0,5.0,4.5,58,"Oppo Oppo A 170 smartphone with modern design, reliable performance and high quality.",4GB,512GB,Silver
+69,Vivo Y 824,Vivo,Smartphone,39300.0,28.0,4.2,71,"Vivo Vivo Y 824 smartphone with modern design, reliable performance and high quality.",16GB,1TB,Blue
+70,Moto Edge 546,Motorola,Smartphone,62900.0,12.0,4.0,16,"Motorola Moto Edge 546 smartphone with modern design, reliable performance and high quality.",12GB,128GB,Blue
+71,Moto Edge 444,Motorola,Smartphone,13800.0,15.0,4.2,28,"Motorola Moto Edge 444 smartphone with modern design, reliable performance and high quality.",6GB,256GB,Silver
+72,Realme Narzo 386,Realme,Smartphone,64500.0,21.0,4.3,29,"Realme Realme Narzo 386 smartphone with modern design, reliable performance and high quality.",6GB,512GB,Black
+73,Moto G 807,Motorola,Smartphone,105500.0,20.0,4.5,62,"Motorola Moto G 807 smartphone with modern design, reliable performance and high quality.",4GB,256GB,Black
+74,Redmi 808,Xiaomi,Smartphone,57800.0,23.0,4.0,52,"Xiaomi Redmi 808 smartphone with modern design, reliable performance and high quality.",16GB,1TB,Silver
+75,Vivo Y 863,Vivo,Smartphone,75700.0,19.0,4.0,39,"Vivo Vivo Y 863 smartphone with modern design, reliable performance and high quality.",8GB,128GB,Blue
+76,iPhone 423,Apple,Smartphone,32400.0,29.0,4.6,93,"Apple iPhone 423 smartphone with modern design, reliable performance and high quality.",6GB,128GB,White
+77,Moto Edge 841,Motorola,Smartphone,115400.0,8.0,4.4,29,"Motorola Moto Edge 841 smartphone with modern design, reliable performance and high quality.",6GB,256GB,Blue
+78,OnePlus 114,OnePlus,Smartphone,117300.0,6.0,3.7,11,"OnePlus OnePlus 114 smartphone with modern design, reliable performance and high quality.",8GB,128GB,Gray
+79,Moto G 993,Motorola,Smartphone,10500.0,20.0,4.4,66,"Motorola Moto G 993 smartphone with modern design, reliable performance and high quality.",8GB,128GB,Silver
+80,Galaxy M 982,Samsung,Smartphone,105800.0,7.0,3.7,56,"Samsung Galaxy M 982 smartphone with modern design, reliable performance and high quality.",4GB,1TB,Silver
+81,Nitro 154,Acer,Laptop,92100.0,23.0,3.7,43,"Acer Nitro 154 laptop with modern design, reliable performance and high quality.",6GB,64GB,Black
+82,ROG 720,Asus,Laptop,122400.0,17.0,4.7,62,"Asus ROG 720 laptop with modern design, reliable performance and high quality.",8GB,1TB,Silver
+83,ThinkPad 682,Lenovo,Laptop,54600.0,28.0,4.4,17,"Lenovo ThinkPad 682 laptop with modern design, reliable performance and high quality.",6GB,256GB,White
+84,Aspire 260,Acer,Laptop,128200.0,7.0,3.8,25,"Acer Aspire 260 laptop with modern design, reliable performance and high quality.",12GB,512GB,Black
+85,Nitro 581,Acer,Laptop,149200.0,14.0,3.5,95,"Acer Nitro 581 laptop with modern design, reliable performance and high quality.",12GB,64GB,Blue
+86,Aspire 370,Acer,Laptop,111000.0,22.0,4.1,33,"Acer Aspire 370 laptop with modern design, reliable performance and high quality.",8GB,128GB,White
+87,MacBook Air 269,Apple,Laptop,155900.0,23.0,4.4,41,"Apple MacBook Air 269 laptop with modern design, reliable performance and high quality.",4GB,512GB,Silver
+88,Swift 816,Acer,Laptop,194800.0,21.0,4.9,74,"Acer Swift 816 laptop with modern design, reliable performance and high quality.",12GB,64GB,Silver
+89,VivoBook 542,Asus,Laptop,162000.0,5.0,4.4,16,"Asus VivoBook 542 laptop with modern design, reliable performance and high quality.",16GB,1TB,White
+90,MacBook Pro 690,Apple,Laptop,46400.0,10.0,4.6,65,"Apple MacBook Pro 690 laptop with modern design, reliable performance and high quality.",12GB,256GB,Gray
+91,XPS 546,Dell,Laptop,231400.0,20.0,5.0,49,"Dell XPS 546 laptop with modern design, reliable performance and high quality.",8GB,256GB,Silver
+92,Aspire 978,Acer,Laptop,95800.0,27.0,4.0,68,"Acer Aspire 978 laptop with modern design, reliable performance and high quality.",12GB,1TB,Blue
+93,MacBook Pro 190,Apple,Laptop,158800.0,8.0,3.9,56,"Apple MacBook Pro 190 laptop with modern design, reliable performance and high quality.",4GB,1TB,Gray
+94,ThinkPad 155,Lenovo,Laptop,106800.0,24.0,4.3,68,"Lenovo ThinkPad 155 laptop with modern design, reliable performance and high quality.",4GB,128GB,Silver
+95,Envy 234,HP,Laptop,147900.0,27.0,4.2,67,"HP Envy 234 laptop with modern design, reliable performance and high quality.",4GB,1TB,Black
+96,Modern 826,MSI,Laptop,94800.0,5.0,4.0,75,"MSI Modern 826 laptop with modern design, reliable performance and high quality.",4GB,128GB,Silver
+97,Modern 572,MSI,Laptop,78100.0,9.0,4.5,68,"MSI Modern 572 laptop with modern design, reliable performance and high quality.",16GB,256GB,Blue
+98,ThinkPad 583,Lenovo,Laptop,129800.0,9.0,4.2,54,"Lenovo ThinkPad 583 laptop with modern design, reliable performance and high quality.",16GB,1TB,White
+99,Aspire 984,Acer,Laptop,58500.0,30.0,3.9,58,"Acer Aspire 984 laptop with modern design, reliable performance and high quality.",16GB,256GB,Blue
+100,Modern 389,MSI,Laptop,152200.0,23.0,4.8,89,"MSI Modern 389 laptop with modern design, reliable performance and high quality.",6GB,512GB,Silver
+101,ROG 453,Asus,Laptop,166100.0,22.0,4.3,53,"Asus ROG 453 laptop with modern design, reliable performance and high quality.",8GB,128GB,Silver
+102,Aspire 685,Acer,Laptop,186800.0,29.0,3.9,57,"Acer Aspire 685 laptop with modern design, reliable performance and high quality.",8GB,512GB,Black
+103,Swift 495,Acer,Laptop,92300.0,6.0,4.2,21,"Acer Swift 495 laptop with modern design, reliable performance and high quality.",16GB,256GB,Gray
+104,Modern 995,MSI,Laptop,210300.0,19.0,3.6,6,"MSI Modern 995 laptop with modern design, reliable performance and high quality.",12GB,128GB,White
+105,MacBook Pro 900,Apple,Laptop,138500.0,27.0,4.0,55,"Apple MacBook Pro 900 laptop with modern design, reliable performance and high quality.",8GB,1TB,Black
+106,ThinkPad 741,Lenovo,Laptop,229800.0,6.0,4.8,84,"Lenovo ThinkPad 741 laptop with modern design, reliable performance and high quality.",6GB,256GB,Black
+107,XPS 192,Dell,Laptop,207700.0,29.0,5.0,86,"Dell XPS 192 laptop with modern design, reliable performance and high quality.",12GB,128GB,Black
+108,Swift 129,Acer,Laptop,48800.0,6.0,4.0,42,"Acer Swift 129 laptop with modern design, reliable performance and high quality.",8GB,512GB,Blue
+109,Inspiron 643,Dell,Laptop,198700.0,30.0,4.3,28,"Dell Inspiron 643 laptop with modern design, reliable performance and high quality.",6GB,64GB,White
+110,ROG 734,Asus,Laptop,128600.0,23.0,4.2,23,"Asus ROG 734 laptop with modern design, reliable performance and high quality.",12GB,256GB,White
+111,ThinkPad 782,Lenovo,Laptop,33800.0,19.0,4.8,41,"Lenovo ThinkPad 782 laptop with modern design, reliable performance and high quality.",6GB,64GB,Gray
+112,ThinkPad 701,Lenovo,Laptop,152500.0,18.0,4.5,93,"Lenovo ThinkPad 701 laptop with modern design, reliable performance and high quality.",12GB,256GB,Blue
+113,Vostro 973,Dell,Laptop,227900.0,17.0,3.7,78,"Dell Vostro 973 laptop with modern design, reliable performance and high quality.",16GB,256GB,Blue
+114,Swift 122,Acer,Laptop,192100.0,23.0,3.9,92,"Acer Swift 122 laptop with modern design, reliable performance and high quality.",16GB,512GB,Black
+115,Katana 894,MSI,Laptop,124200.0,16.0,4.4,33,"MSI Katana 894 laptop with modern design, reliable performance and high quality.",16GB,256GB,White
+116,Nitro 885,Acer,Laptop,86000.0,25.0,4.4,87,"Acer Nitro 885 laptop with modern design, reliable performance and high quality.",8GB,512GB,Black
+117,MacBook Pro 849,Apple,Laptop,83800.0,14.0,3.6,46,"Apple MacBook Pro 849 laptop with modern design, reliable performance and high quality.",6GB,128GB,Silver
+118,XPS 997,Dell,Laptop,179800.0,13.0,4.3,26,"Dell XPS 997 laptop with modern design, reliable performance and high quality.",12GB,256GB,Blue
+119,Swift 923,Acer,Laptop,77100.0,7.0,4.2,23,"Acer Swift 923 laptop with modern design, reliable performance and high quality.",12GB,1TB,White
+120,Pavilion 909,HP,Laptop,191600.0,22.0,3.5,20,"HP Pavilion 909 laptop with modern design, reliable performance and high quality.",8GB,256GB,Silver
+121,ROG 942,Asus,Laptop,182100.0,12.0,3.7,65,"Asus ROG 942 laptop with modern design, reliable performance and high quality.",16GB,1TB,Black
+122,Envy 326,HP,Laptop,55800.0,19.0,4.5,94,"HP Envy 326 laptop with modern design, reliable performance and high quality.",12GB,64GB,Blue
+123,Inspiron 138,Dell,Laptop,154600.0,8.0,5.0,17,"Dell Inspiron 138 laptop with modern design, reliable performance and high quality.",16GB,128GB,White
+124,ThinkPad 479,Lenovo,Laptop,201600.0,28.0,4.4,24,"Lenovo ThinkPad 479 laptop with modern design, reliable performance and high quality.",4GB,512GB,Silver
+125,ROG 386,Asus,Laptop,43400.0,11.0,4.5,61,"Asus ROG 386 laptop with modern design, reliable performance and high quality.",6GB,256GB,Silver
+126,MacBook Pro 657,Apple,Laptop,176900.0,13.0,3.6,29,"Apple MacBook Pro 657 laptop with modern design, reliable performance and high quality.",12GB,64GB,Black
+127,Aspire 757,Acer,Laptop,38700.0,15.0,3.6,36,"Acer Aspire 757 laptop with modern design, reliable performance and high quality.",16GB,128GB,White
+128,MacBook Air 700,Apple,Laptop,118400.0,12.0,4.7,47,"Apple MacBook Air 700 laptop with modern design, reliable performance and high quality.",16GB,64GB,White
+129,Pavilion 233,HP,Laptop,132600.0,8.0,4.7,89,"HP Pavilion 233 laptop with modern design, reliable performance and high quality.",6GB,64GB,Black
+130,Pavilion 702,HP,Laptop,162600.0,13.0,3.5,11,"HP Pavilion 702 laptop with modern design, reliable performance and high quality.",12GB,1TB,White
+131,MacBook Air 587,Apple,Laptop,213600.0,21.0,4.7,80,"Apple MacBook Air 587 laptop with modern design, reliable performance and high quality.",12GB,1TB,Black
+132,XPS 144,Dell,Laptop,243500.0,25.0,4.0,8,"Dell XPS 144 laptop with modern design, reliable performance and high quality.",12GB,512GB,Black
+133,Legion 210,Lenovo,Laptop,230800.0,19.0,4.6,14,"Lenovo Legion 210 laptop with modern design, reliable performance and high quality.",8GB,1TB,Black
+134,Inspiron 229,Dell,Laptop,142600.0,23.0,4.4,75,"Dell Inspiron 229 laptop with modern design, reliable performance and high quality.",12GB,1TB,Blue
+135,ROG 564,Asus,Laptop,237000.0,8.0,4.4,94,"Asus ROG 564 laptop with modern design, reliable performance and high quality.",16GB,128GB,Black
+136,ThinkPad 333,Lenovo,Laptop,199400.0,19.0,4.0,56,"Lenovo ThinkPad 333 laptop with modern design, reliable performance and high quality.",4GB,256GB,Silver
+137,ThinkPad 781,Lenovo,Laptop,134400.0,9.0,4.1,92,"Lenovo ThinkPad 781 laptop with modern design, reliable performance and high quality.",4GB,64GB,Silver
+138,Modern 195,MSI,Laptop,206800.0,28.0,3.6,52,"MSI Modern 195 laptop with modern design, reliable performance and high quality.",16GB,64GB,White
+139,TUF Gaming 675,Asus,Laptop,165000.0,18.0,4.5,50,"Asus TUF Gaming 675 laptop with modern design, reliable performance and high quality.",4GB,256GB,Silver
+140,ROG 460,Asus,Laptop,72400.0,11.0,4.4,24,"Asus ROG 460 laptop with modern design, reliable performance and high quality.",6GB,64GB,Silver
+141,Envy 476,HP,Laptop,77000.0,23.0,4.6,33,"HP Envy 476 laptop with modern design, reliable performance and high quality.",16GB,1TB,Silver
+142,TUF Gaming 758,Asus,Laptop,40700.0,26.0,4.4,93,"Asus TUF Gaming 758 laptop with modern design, reliable performance and high quality.",4GB,128GB,Blue
+143,Envy 880,HP,Laptop,156500.0,16.0,4.9,5,"HP Envy 880 laptop with modern design, reliable performance and high quality.",6GB,1TB,White
+144,Swift 171,Acer,Laptop,88100.0,5.0,4.6,16,"Acer Swift 171 laptop with modern design, reliable performance and high quality.",6GB,512GB,Gray
+145,ThinkPad 449,Lenovo,Laptop,94400.0,28.0,4.1,46,"Lenovo ThinkPad 449 laptop with modern design, reliable performance and high quality.",16GB,64GB,Gray
+146,MacBook Air 261,Apple,Laptop,50300.0,13.0,4.5,61,"Apple MacBook Air 261 laptop with modern design, reliable performance and high quality.",12GB,1TB,Silver
+147,ThinkPad 379,Lenovo,Laptop,118200.0,8.0,4.6,49,"Lenovo ThinkPad 379 laptop with modern design, reliable performance and high quality.",4GB,256GB,Silver
+148,Nitro 707,Acer,Laptop,229300.0,14.0,4.3,10,"Acer Nitro 707 laptop with modern design, reliable performance and high quality.",12GB,1TB,White
+149,MacBook Air 309,Apple,Laptop,153400.0,29.0,4.9,22,"Apple MacBook Air 309 laptop with modern design, reliable performance and high quality.",8GB,256GB,Blue
+150,MacBook Air 609,Apple,Laptop,206300.0,17.0,3.8,73,"Apple MacBook Air 609 laptop with modern design, reliable performance and high quality.",16GB,1TB,White
+151,Prestige 925,MSI,Laptop,175000.0,28.0,3.6,10,"MSI Prestige 925 laptop with modern design, reliable performance and high quality.",4GB,512GB,Silver
+152,MacBook Pro 689,Apple,Laptop,205800.0,27.0,4.4,86,"Apple MacBook Pro 689 laptop with modern design, reliable performance and high quality.",8GB,64GB,Silver
+153,IdeaPad 432,Lenovo,Laptop,100300.0,24.0,4.7,63,"Lenovo IdeaPad 432 laptop with modern design, reliable performance and high quality.",4GB,512GB,Blue
+154,Modern 349,MSI,Laptop,208400.0,21.0,4.4,15,"MSI Modern 349 laptop with modern design, reliable performance and high quality.",8GB,256GB,Silver
+155,Vostro 897,Dell,Laptop,98800.0,25.0,3.6,19,"Dell Vostro 897 laptop with modern design, reliable performance and high quality.",16GB,128GB,Gray
+156,Katana 459,MSI,Laptop,90400.0,9.0,3.9,37,"MSI Katana 459 laptop with modern design, reliable performance and high quality.",6GB,1TB,White
+157,XPS 177,Dell,Laptop,102500.0,25.0,4.9,68,"Dell XPS 177 laptop with modern design, reliable performance and high quality.",16GB,1TB,Silver
+158,Legion 678,Lenovo,Laptop,162300.0,25.0,4.8,45,"Lenovo Legion 678 laptop with modern design, reliable performance and high quality.",12GB,64GB,White
+159,ThinkPad 746,Lenovo,Laptop,154000.0,23.0,4.7,12,"Lenovo ThinkPad 746 laptop with modern design, reliable performance and high quality.",16GB,64GB,Blue
+160,Victus 562,HP,Laptop,45400.0,14.0,3.6,14,"HP Victus 562 laptop with modern design, reliable performance and high quality.",16GB,1TB,Black
+161,Riff 573,Skullcandy,Headphones,30700.0,30.0,4.3,99,"Skullcandy Riff 573 headphones with modern design, reliable performance and high quality.",,,Black
+162,Momentum 429,Sennheiser,Headphones,31900.0,9.0,4.2,12,"Sennheiser Momentum 429 headphones with modern design, reliable performance and high quality.",,,Silver
+163,Live 831,JBL,Headphones,5300.0,10.0,4.3,10,"JBL Live 831 headphones with modern design, reliable performance and high quality.",,,White
+164,Airdopes 549,Boat,Headphones,27800.0,10.0,4.3,51,"Boat Airdopes 549 headphones with modern design, reliable performance and high quality.",,,Blue
+165,SoundLink 518,Bose,Headphones,18300.0,6.0,4.5,85,"Bose SoundLink 518 headphones with modern design, reliable performance and high quality.",,,Blue
+166,Live 196,JBL,Headphones,29500.0,14.0,4.5,37,"JBL Live 196 headphones with modern design, reliable performance and high quality.",,,Gray
+167,WF 183,Sony,Headphones,30800.0,16.0,4.5,44,"Sony WF 183 headphones with modern design, reliable performance and high quality.",,,Silver
+168,XB 825,Sony,Headphones,5300.0,17.0,4.0,87,"Sony XB 825 headphones with modern design, reliable performance and high quality.",,,Blue
+169,XB 819,Sony,Headphones,38800.0,21.0,5.0,16,"Sony XB 819 headphones with modern design, reliable performance and high quality.",,,Silver
+170,Riff 118,Skullcandy,Headphones,19500.0,11.0,4.0,48,"Skullcandy Riff 118 headphones with modern design, reliable performance and high quality.",,,Silver
+171,WH 240,Sony,Headphones,8900.0,30.0,3.6,17,"Sony WH 240 headphones with modern design, reliable performance and high quality.",,,Gray
+172,Crusher 777,Skullcandy,Headphones,18200.0,24.0,4.8,21,"Skullcandy Crusher 777 headphones with modern design, reliable performance and high quality.",,,Gray
+173,Momentum 266,Sennheiser,Headphones,10200.0,29.0,4.7,84,"Sennheiser Momentum 266 headphones with modern design, reliable performance and high quality.",,,White
+174,Airdopes 144,Boat,Headphones,22000.0,28.0,4.0,35,"Boat Airdopes 144 headphones with modern design, reliable performance and high quality.",,,Silver
+175,Riff 870,Skullcandy,Headphones,39300.0,12.0,4.7,73,"Skullcandy Riff 870 headphones with modern design, reliable performance and high quality.",,,White
+176,SoundLink 955,Bose,Headphones,10900.0,23.0,4.1,61,"Bose SoundLink 955 headphones with modern design, reliable performance and high quality.",,,Silver
+177,SoundLink 614,Bose,Headphones,28000.0,10.0,4.1,30,"Bose SoundLink 614 headphones with modern design, reliable performance and high quality.",,,Gray
+178,WF 153,Sony,Headphones,33800.0,16.0,4.2,75,"Sony WF 153 headphones with modern design, reliable performance and high quality.",,,Black
+179,Rockerz 391,Boat,Headphones,5200.0,13.0,4.6,62,"Boat Rockerz 391 headphones with modern design, reliable performance and high quality.",,,Gray
+180,WF 193,Sony,Headphones,12300.0,16.0,4.7,8,"Sony WF 193 headphones with modern design, reliable performance and high quality.",,,Silver
+181,Live 614,JBL,Headphones,20100.0,7.0,3.9,52,"JBL Live 614 headphones with modern design, reliable performance and high quality.",,,White
+182,Live 201,JBL,Headphones,37500.0,30.0,4.5,23,"JBL Live 201 headphones with modern design, reliable performance and high quality.",,,White
+183,Live 949,JBL,Headphones,25100.0,9.0,4.5,95,"JBL Live 949 headphones with modern design, reliable performance and high quality.",,,Silver
+184,Momentum 181,Sennheiser,Headphones,1900.0,9.0,3.9,75,"Sennheiser Momentum 181 headphones with modern design, reliable performance and high quality.",,,Gray
+185,Riff 213,Skullcandy,Headphones,15700.0,8.0,3.9,11,"Skullcandy Riff 213 headphones with modern design, reliable performance and high quality.",,,White
+186,HD 164,Sennheiser,Headphones,6600.0,20.0,4.8,81,"Sennheiser HD 164 headphones with modern design, reliable performance and high quality.",,,Gray
+187,Quantum 627,JBL,Headphones,30400.0,9.0,3.9,42,"JBL Quantum 627 headphones with modern design, reliable performance and high quality.",,,Silver
+188,Quantum 461,JBL,Headphones,13300.0,10.0,4.4,90,"JBL Quantum 461 headphones with modern design, reliable performance and high quality.",,,Black
+189,Riff 169,Skullcandy,Headphones,27900.0,30.0,4.3,69,"Skullcandy Riff 169 headphones with modern design, reliable performance and high quality.",,,Gray
+190,Live 994,JBL,Headphones,25000.0,17.0,3.6,52,"JBL Live 994 headphones with modern design, reliable performance and high quality.",,,Blue
+191,Rockerz 465,Boat,Headphones,4400.0,28.0,4.0,89,"Boat Rockerz 465 headphones with modern design, reliable performance and high quality.",,,Black
+192,Riff 236,Skullcandy,Headphones,3200.0,15.0,4.0,87,"Skullcandy Riff 236 headphones with modern design, reliable performance and high quality.",,,White
+193,Airdopes 812,Boat,Headphones,25500.0,30.0,4.4,22,"Boat Airdopes 812 headphones with modern design, reliable performance and high quality.",,,Black
+194,Airdopes 137,Boat,Headphones,16000.0,30.0,3.8,30,"Boat Airdopes 137 headphones with modern design, reliable performance and high quality.",,,Black
+195,SoundLink 627,Bose,Headphones,21300.0,22.0,5.0,65,"Bose SoundLink 627 headphones with modern design, reliable performance and high quality.",,,Blue
+196,Quantum 295,JBL,Headphones,15600.0,29.0,4.0,11,"JBL Quantum 295 headphones with modern design, reliable performance and high quality.",,,Blue
+197,QuietComfort 918,Bose,Headphones,19800.0,17.0,4.2,100,"Bose QuietComfort 918 headphones with modern design, reliable performance and high quality.",,,Silver
+198,HD 291,Sennheiser,Headphones,26400.0,16.0,4.5,71,"Sennheiser HD 291 headphones with modern design, reliable performance and high quality.",,,Blue
+199,Quantum 534,JBL,Headphones,5000.0,10.0,4.1,74,"JBL Quantum 534 headphones with modern design, reliable performance and high quality.",,,Blue
+200,QuietComfort 181,Bose,Headphones,17700.0,14.0,4.5,62,"Bose QuietComfort 181 headphones with modern design, reliable performance and high quality.",,,Gray
+201,Airdopes 270,Boat,Headphones,36300.0,19.0,4.2,10,"Boat Airdopes 270 headphones with modern design, reliable performance and high quality.",,,Blue
+202,Riff 381,Skullcandy,Headphones,33700.0,6.0,5.0,14,"Skullcandy Riff 381 headphones with modern design, reliable performance and high quality.",,,Silver
+203,QuietComfort 131,Bose,Headphones,8300.0,26.0,4.8,61,"Bose QuietComfort 131 headphones with modern design, reliable performance and high quality.",,,Black
+204,WH 341,Sony,Headphones,34000.0,17.0,4.0,77,"Sony WH 341 headphones with modern design, reliable performance and high quality.",,,Black
+205,Crusher 795,Skullcandy,Headphones,24000.0,16.0,4.9,61,"Skullcandy Crusher 795 headphones with modern design, reliable performance and high quality.",,,Black
+206,Crusher 642,Skullcandy,Headphones,19700.0,25.0,4.1,40,"Skullcandy Crusher 642 headphones with modern design, reliable performance and high quality.",,,White
+207,Tune 853,JBL,Headphones,10500.0,17.0,4.2,76,"JBL Tune 853 headphones with modern design, reliable performance and high quality.",,,Black
+208,SoundLink 820,Bose,Headphones,23800.0,24.0,3.8,41,"Bose SoundLink 820 headphones with modern design, reliable performance and high quality.",,,Silver
+209,WH 238,Sony,Headphones,4700.0,27.0,4.2,61,"Sony WH 238 headphones with modern design, reliable performance and high quality.",,,Black
+210,Airdopes 783,Boat,Headphones,18700.0,22.0,4.6,74,"Boat Airdopes 783 headphones with modern design, reliable performance and high quality.",,,Blue
+211,QuietComfort 828,Bose,Headphones,37300.0,25.0,4.9,27,"Bose QuietComfort 828 headphones with modern design, reliable performance and high quality.",,,Blue
+212,Crusher 224,Skullcandy,Headphones,11200.0,12.0,4.7,68,"Skullcandy Crusher 224 headphones with modern design, reliable performance and high quality.",,,Black
+213,SoundLink 578,Bose,Headphones,29200.0,7.0,3.7,13,"Bose SoundLink 578 headphones with modern design, reliable performance and high quality.",,,Blue
+214,HD 638,Sennheiser,Headphones,22000.0,23.0,4.7,14,"Sennheiser HD 638 headphones with modern design, reliable performance and high quality.",,,White
+215,QuietComfort 560,Bose,Headphones,24800.0,16.0,4.5,21,"Bose QuietComfort 560 headphones with modern design, reliable performance and high quality.",,,Gray
+216,Rockerz 886,Boat,Headphones,7600.0,6.0,4.1,20,"Boat Rockerz 886 headphones with modern design, reliable performance and high quality.",,,Gray
+217,WF 268,Sony,Headphones,9200.0,27.0,4.0,33,"Sony WF 268 headphones with modern design, reliable performance and high quality.",,,Blue
+218,Riff 966,Skullcandy,Headphones,5000.0,25.0,3.9,75,"Skullcandy Riff 966 headphones with modern design, reliable performance and high quality.",,,Blue
+219,XB 410,Sony,Headphones,32400.0,21.0,4.3,87,"Sony XB 410 headphones with modern design, reliable performance and high quality.",,,White
+220,Crusher 275,Skullcandy,Headphones,34700.0,24.0,4.4,48,"Skullcandy Crusher 275 headphones with modern design, reliable performance and high quality.",,,Gray
+221,Tune 183,JBL,Headphones,3300.0,29.0,4.9,78,"JBL Tune 183 headphones with modern design, reliable performance and high quality.",,,Blue
+222,Rockerz 885,Boat,Headphones,30200.0,25.0,4.1,8,"Boat Rockerz 885 headphones with modern design, reliable performance and high quality.",,,Silver
+223,Airdopes 757,Boat,Headphones,16400.0,30.0,4.2,92,"Boat Airdopes 757 headphones with modern design, reliable performance and high quality.",,,Silver
+224,SoundLink 174,Bose,Headphones,36200.0,19.0,3.6,58,"Bose SoundLink 174 headphones with modern design, reliable performance and high quality.",,,Silver
+225,Momentum 448,Sennheiser,Headphones,32000.0,27.0,3.7,45,"Sennheiser Momentum 448 headphones with modern design, reliable performance and high quality.",,,Blue
+226,Momentum 878,Sennheiser,Headphones,19900.0,8.0,4.3,45,"Sennheiser Momentum 878 headphones with modern design, reliable performance and high quality.",,,White
+227,Momentum 373,Sennheiser,Headphones,24000.0,8.0,3.9,11,"Sennheiser Momentum 373 headphones with modern design, reliable performance and high quality.",,,Blue
+228,HD 354,Sennheiser,Headphones,9100.0,23.0,4.7,97,"Sennheiser HD 354 headphones with modern design, reliable performance and high quality.",,,Blue
+229,WH 610,Sony,Headphones,27300.0,14.0,4.2,68,"Sony WH 610 headphones with modern design, reliable performance and high quality.",,,Black
+230,Live 617,JBL,Headphones,24400.0,11.0,5.0,79,"JBL Live 617 headphones with modern design, reliable performance and high quality.",,,Blue
+231,Tune 388,JBL,Headphones,26300.0,25.0,4.4,91,"JBL Tune 388 headphones with modern design, reliable performance and high quality.",,,Silver
+232,QuietComfort 967,Bose,Headphones,6500.0,13.0,4.1,98,"Bose QuietComfort 967 headphones with modern design, reliable performance and high quality.",,,Blue
+233,HD 146,Sennheiser,Headphones,21500.0,22.0,3.6,29,"Sennheiser HD 146 headphones with modern design, reliable performance and high quality.",,,Blue
+234,Riff 175,Skullcandy,Headphones,20700.0,29.0,4.3,75,"Skullcandy Riff 175 headphones with modern design, reliable performance and high quality.",,,Blue
+235,Crusher 231,Skullcandy,Headphones,5900.0,30.0,4.1,48,"Skullcandy Crusher 231 headphones with modern design, reliable performance and high quality.",,,Gray
+236,QuietComfort 303,Bose,Headphones,31800.0,21.0,4.3,10,"Bose QuietComfort 303 headphones with modern design, reliable performance and high quality.",,,Black
+237,Tune 830,JBL,Headphones,18000.0,21.0,4.7,63,"JBL Tune 830 headphones with modern design, reliable performance and high quality.",,,White
+238,Crusher 435,Skullcandy,Headphones,32300.0,17.0,4.0,83,"Skullcandy Crusher 435 headphones with modern design, reliable performance and high quality.",,,Blue
+239,Riff 619,Skullcandy,Headphones,27000.0,27.0,4.3,77,"Skullcandy Riff 619 headphones with modern design, reliable performance and high quality.",,,Blue
+240,Momentum 477,Sennheiser,Headphones,17900.0,18.0,4.5,79,"Sennheiser Momentum 477 headphones with modern design, reliable performance and high quality.",,,Blue
+241,Wave 711,Boat,Smartwatch,50500.0,25.0,3.9,79,"Boat Wave 711 smartwatch with modern design, reliable performance and high quality.",,,Gray
+242,Galaxy Watch 697,Samsung,Smartwatch,51100.0,25.0,3.8,97,"Samsung Galaxy Watch 697 smartwatch with modern design, reliable performance and high quality.",,,Gray
+243,Versa 941,Fitbit,Smartwatch,71700.0,23.0,3.9,94,"Fitbit Versa 941 smartwatch with modern design, reliable performance and high quality.",,,Black
+244,Galaxy Watch 551,Samsung,Smartwatch,34100.0,18.0,4.1,93,"Samsung Galaxy Watch 551 smartwatch with modern design, reliable performance and high quality.",,,White
+245,Charge 993,Fitbit,Smartwatch,77300.0,27.0,4.6,22,"Fitbit Charge 993 smartwatch with modern design, reliable performance and high quality.",,,Gray
+246,Galaxy Watch 778,Samsung,Smartwatch,50900.0,15.0,4.3,27,"Samsung Galaxy Watch 778 smartwatch with modern design, reliable performance and high quality.",,,Silver
+247,NoiseFit 659,Noise,Smartwatch,38200.0,28.0,4.5,92,"Noise NoiseFit 659 smartwatch with modern design, reliable performance and high quality.",,,Blue
+248,NoiseFit 296,Noise,Smartwatch,27200.0,14.0,3.9,33,"Noise NoiseFit 296 smartwatch with modern design, reliable performance and high quality.",,,Blue
+249,Vivoactive 806,Garmin,Smartwatch,74100.0,20.0,4.2,49,"Garmin Vivoactive 806 smartwatch with modern design, reliable performance and high quality.",,,Gray
+250,Storm 394,Boat,Smartwatch,14400.0,22.0,4.4,53,"Boat Storm 394 smartwatch with modern design, reliable performance and high quality.",,,Silver
+251,Vivoactive 397,Garmin,Smartwatch,6300.0,27.0,3.9,15,"Garmin Vivoactive 397 smartwatch with modern design, reliable performance and high quality.",,,Blue
+252,Charge 865,Fitbit,Smartwatch,51000.0,22.0,3.8,39,"Fitbit Charge 865 smartwatch with modern design, reliable performance and high quality.",,,Gray
+253,Storm 240,Boat,Smartwatch,13100.0,23.0,4.4,35,"Boat Storm 240 smartwatch with modern design, reliable performance and high quality.",,,White
+254,Apple Watch 753,Apple,Smartwatch,25800.0,18.0,3.6,47,"Apple Apple Watch 753 smartwatch with modern design, reliable performance and high quality.",,,Silver
+255,Apple Watch 105,Apple,Smartwatch,58300.0,10.0,5.0,57,"Apple Apple Watch 105 smartwatch with modern design, reliable performance and high quality.",,,Silver
+256,Versa 874,Fitbit,Smartwatch,31400.0,25.0,4.0,12,"Fitbit Versa 874 smartwatch with modern design, reliable performance and high quality.",,,Black
+257,Wave 647,Boat,Smartwatch,77600.0,6.0,4.6,27,"Boat Wave 647 smartwatch with modern design, reliable performance and high quality.",,,Silver
+258,Galaxy Watch 956,Samsung,Smartwatch,42600.0,10.0,4.7,100,"Samsung Galaxy Watch 956 smartwatch with modern design, reliable performance and high quality.",,,Blue
+259,Apple Watch 405,Apple,Smartwatch,60100.0,15.0,4.4,41,"Apple Apple Watch 405 smartwatch with modern design, reliable performance and high quality.",,,Silver
+260,Storm 237,Boat,Smartwatch,53600.0,11.0,4.2,19,"Boat Storm 237 smartwatch with modern design, reliable performance and high quality.",,,Blue
+261,Galaxy Watch 763,Samsung,Smartwatch,28300.0,5.0,4.6,99,"Samsung Galaxy Watch 763 smartwatch with modern design, reliable performance and high quality.",,,Blue
+262,Vivoactive 279,Garmin,Smartwatch,64500.0,17.0,4.8,59,"Garmin Vivoactive 279 smartwatch with modern design, reliable performance and high quality.",,,Gray
+263,Vivoactive 510,Garmin,Smartwatch,70500.0,9.0,3.6,66,"Garmin Vivoactive 510 smartwatch with modern design, reliable performance and high quality.",,,Blue
+264,Galaxy Watch 367,Samsung,Smartwatch,41200.0,29.0,3.9,39,"Samsung Galaxy Watch 367 smartwatch with modern design, reliable performance and high quality.",,,Blue
+265,Vivoactive 367,Garmin,Smartwatch,68900.0,12.0,4.0,12,"Garmin Vivoactive 367 smartwatch with modern design, reliable performance and high quality.",,,Black
+266,Charge 263,Fitbit,Smartwatch,43500.0,27.0,4.5,44,"Fitbit Charge 263 smartwatch with modern design, reliable performance and high quality.",,,Black
+267,Storm 476,Boat,Smartwatch,64900.0,9.0,3.8,66,"Boat Storm 476 smartwatch with modern design, reliable performance and high quality.",,,White
+268,Charge 525,Fitbit,Smartwatch,73800.0,20.0,4.3,73,"Fitbit Charge 525 smartwatch with modern design, reliable performance and high quality.",,,White
+269,Galaxy Watch 638,Samsung,Smartwatch,47700.0,16.0,4.3,14,"Samsung Galaxy Watch 638 smartwatch with modern design, reliable performance and high quality.",,,Gray
+270,Apple Watch 948,Apple,Smartwatch,58000.0,11.0,4.9,78,"Apple Apple Watch 948 smartwatch with modern design, reliable performance and high quality.",,,Gray
+271,Galaxy Watch 435,Samsung,Smartwatch,55200.0,26.0,4.2,31,"Samsung Galaxy Watch 435 smartwatch with modern design, reliable performance and high quality.",,,Gray
+272,Versa 622,Fitbit,Smartwatch,47600.0,19.0,4.7,21,"Fitbit Versa 622 smartwatch with modern design, reliable performance and high quality.",,,Gray
+273,Charge 677,Fitbit,Smartwatch,7900.0,26.0,4.3,44,"Fitbit Charge 677 smartwatch with modern design, reliable performance and high quality.",,,Black
+274,Charge 936,Fitbit,Smartwatch,2300.0,23.0,4.6,14,"Fitbit Charge 936 smartwatch with modern design, reliable performance and high quality.",,,Black
+275,Charge 817,Fitbit,Smartwatch,8500.0,6.0,4.3,13,"Fitbit Charge 817 smartwatch with modern design, reliable performance and high quality.",,,Silver
+276,Apple Watch 518,Apple,Smartwatch,20400.0,29.0,4.7,87,"Apple Apple Watch 518 smartwatch with modern design, reliable performance and high quality.",,,Silver
+277,Forerunner 559,Garmin,Smartwatch,40600.0,26.0,4.1,89,"Garmin Forerunner 559 smartwatch with modern design, reliable performance and high quality.",,,Gray
+278,Galaxy Watch 221,Samsung,Smartwatch,20200.0,17.0,5.0,72,"Samsung Galaxy Watch 221 smartwatch with modern design, reliable performance and high quality.",,,White
+279,Wave 954,Boat,Smartwatch,2300.0,14.0,4.6,64,"Boat Wave 954 smartwatch with modern design, reliable performance and high quality.",,,Gray
+280,Charge 943,Fitbit,Smartwatch,25500.0,16.0,3.9,24,"Fitbit Charge 943 smartwatch with modern design, reliable performance and high quality.",,,Blue
+281,Galaxy Watch 132,Samsung,Smartwatch,69600.0,29.0,4.1,7,"Samsung Galaxy Watch 132 smartwatch with modern design, reliable performance and high quality.",,,White
+282,Galaxy Watch 203,Samsung,Smartwatch,62800.0,24.0,3.6,91,"Samsung Galaxy Watch 203 smartwatch with modern design, reliable performance and high quality.",,,Black
+283,Galaxy Watch 511,Samsung,Smartwatch,46900.0,11.0,3.9,12,"Samsung Galaxy Watch 511 smartwatch with modern design, reliable performance and high quality.",,,White
+284,NoiseFit 339,Noise,Smartwatch,76900.0,23.0,4.4,81,"Noise NoiseFit 339 smartwatch with modern design, reliable performance and high quality.",,,Blue
+285,Galaxy Watch 997,Samsung,Smartwatch,16600.0,21.0,5.0,33,"Samsung Galaxy Watch 997 smartwatch with modern design, reliable performance and high quality.",,,Silver
+286,Forerunner 162,Garmin,Smartwatch,59000.0,28.0,4.9,27,"Garmin Forerunner 162 smartwatch with modern design, reliable performance and high quality.",,,Silver
+287,NoiseFit 148,Noise,Smartwatch,37200.0,26.0,4.9,53,"Noise NoiseFit 148 smartwatch with modern design, reliable performance and high quality.",,,Gray
+288,Forerunner 518,Garmin,Smartwatch,17200.0,10.0,3.9,73,"Garmin Forerunner 518 smartwatch with modern design, reliable performance and high quality.",,,Silver
+289,Galaxy Watch 407,Samsung,Smartwatch,74400.0,19.0,3.7,12,"Samsung Galaxy Watch 407 smartwatch with modern design, reliable performance and high quality.",,,Gray
+290,Charge 670,Fitbit,Smartwatch,56200.0,12.0,3.7,37,"Fitbit Charge 670 smartwatch with modern design, reliable performance and high quality.",,,White
+291,Vivoactive 560,Garmin,Smartwatch,39900.0,28.0,3.6,29,"Garmin Vivoactive 560 smartwatch with modern design, reliable performance and high quality.",,,Black
+292,Forerunner 789,Garmin,Smartwatch,63900.0,7.0,4.4,29,"Garmin Forerunner 789 smartwatch with modern design, reliable performance and high quality.",,,Gray
+293,Wave 590,Boat,Smartwatch,23300.0,15.0,4.8,43,"Boat Wave 590 smartwatch with modern design, reliable performance and high quality.",,,Black
+294,Galaxy Watch 859,Samsung,Smartwatch,14000.0,29.0,4.6,66,"Samsung Galaxy Watch 859 smartwatch with modern design, reliable performance and high quality.",,,White
+295,Wave 506,Boat,Smartwatch,26500.0,29.0,4.3,41,"Boat Wave 506 smartwatch with modern design, reliable performance and high quality.",,,Silver
+296,Charge 415,Fitbit,Smartwatch,28700.0,20.0,4.0,64,"Fitbit Charge 415 smartwatch with modern design, reliable performance and high quality.",,,Black
+297,Storm 879,Boat,Smartwatch,34700.0,16.0,4.9,45,"Boat Storm 879 smartwatch with modern design, reliable performance and high quality.",,,Silver
+298,Apple Watch 859,Apple,Smartwatch,16900.0,22.0,3.5,79,"Apple Apple Watch 859 smartwatch with modern design, reliable performance and high quality.",,,Gray
+299,Storm 402,Boat,Smartwatch,17600.0,12.0,3.8,53,"Boat Storm 402 smartwatch with modern design, reliable performance and high quality.",,,Gray
+300,Galaxy Watch 663,Samsung,Smartwatch,69000.0,15.0,4.9,37,"Samsung Galaxy Watch 663 smartwatch with modern design, reliable performance and high quality.",,,Silver
+301,Storm 571,Boat,Smartwatch,19200.0,16.0,4.6,26,"Boat Storm 571 smartwatch with modern design, reliable performance and high quality.",,,White
+302,Storm 288,Boat,Smartwatch,57500.0,6.0,5.0,72,"Boat Storm 288 smartwatch with modern design, reliable performance and high quality.",,,Black
+303,Apple Watch 882,Apple,Smartwatch,2600.0,25.0,4.1,34,"Apple Apple Watch 882 smartwatch with modern design, reliable performance and high quality.",,,Black
+304,Wave 109,Boat,Smartwatch,24300.0,16.0,4.3,12,"Boat Wave 109 smartwatch with modern design, reliable performance and high quality.",,,Gray
+305,Storm 775,Boat,Smartwatch,51900.0,22.0,3.5,75,"Boat Storm 775 smartwatch with modern design, reliable performance and high quality.",,,Silver
+306,Apple Watch 642,Apple,Smartwatch,75900.0,14.0,3.9,7,"Apple Apple Watch 642 smartwatch with modern design, reliable performance and high quality.",,,Gray
+307,Storm 925,Boat,Smartwatch,20300.0,8.0,3.7,72,"Boat Storm 925 smartwatch with modern design, reliable performance and high quality.",,,White
+308,Galaxy Watch 734,Samsung,Smartwatch,55900.0,16.0,3.9,39,"Samsung Galaxy Watch 734 smartwatch with modern design, reliable performance and high quality.",,,Silver
+309,Apple Watch 515,Apple,Smartwatch,49000.0,27.0,4.3,33,"Apple Apple Watch 515 smartwatch with modern design, reliable performance and high quality.",,,Blue
+310,Wave 769,Boat,Smartwatch,68500.0,7.0,4.6,56,"Boat Wave 769 smartwatch with modern design, reliable performance and high quality.",,,Silver
+311,Charge 157,Fitbit,Smartwatch,67200.0,10.0,3.5,15,"Fitbit Charge 157 smartwatch with modern design, reliable performance and high quality.",,,Silver
+312,Charge 679,Fitbit,Smartwatch,11700.0,6.0,4.8,34,"Fitbit Charge 679 smartwatch with modern design, reliable performance and high quality.",,,White
+313,Storm 377,Boat,Smartwatch,6700.0,26.0,4.9,40,"Boat Storm 377 smartwatch with modern design, reliable performance and high quality.",,,Gray
+314,ColorFit 283,Noise,Smartwatch,34200.0,11.0,3.5,80,"Noise ColorFit 283 smartwatch with modern design, reliable performance and high quality.",,,White
+315,Storm 178,Boat,Smartwatch,32600.0,12.0,3.7,77,"Boat Storm 178 smartwatch with modern design, reliable performance and high quality.",,,Silver
+316,Storm 493,Boat,Smartwatch,79300.0,30.0,4.6,93,"Boat Storm 493 smartwatch with modern design, reliable performance and high quality.",,,Black
+317,NoiseFit 154,Noise,Smartwatch,12000.0,7.0,4.2,48,"Noise NoiseFit 154 smartwatch with modern design, reliable performance and high quality.",,,Gray
+318,NoiseFit 892,Noise,Smartwatch,35400.0,13.0,3.5,62,"Noise NoiseFit 892 smartwatch with modern design, reliable performance and high quality.",,,Silver
+319,Galaxy Watch 666,Samsung,Smartwatch,40400.0,26.0,4.1,79,"Samsung Galaxy Watch 666 smartwatch with modern design, reliable performance and high quality.",,,Silver
+320,Apple Watch 917,Apple,Smartwatch,27200.0,7.0,4.6,39,"Apple Apple Watch 917 smartwatch with modern design, reliable performance and high quality.",,,White
+321,Redmi Pad 857,Xiaomi,Tablet,49800.0,8.0,4.0,16,"Xiaomi Redmi Pad 857 tablet with modern design, reliable performance and high quality.",8GB,512GB,Black
+322,Tab P 204,Lenovo,Tablet,23500.0,18.0,3.6,62,"Lenovo Tab P 204 tablet with modern design, reliable performance and high quality.",16GB,1TB,Gray
+323,Redmi Pad 126,Xiaomi,Tablet,19100.0,7.0,4.0,81,"Xiaomi Redmi Pad 126 tablet with modern design, reliable performance and high quality.",8GB,512GB,Gray
+324,iPad Air 523,Apple,Tablet,49700.0,28.0,4.7,76,"Apple iPad Air 523 tablet with modern design, reliable performance and high quality.",16GB,1TB,White
+325,Galaxy Tab 273,Samsung,Tablet,24200.0,13.0,3.9,68,"Samsung Galaxy Tab 273 tablet with modern design, reliable performance and high quality.",4GB,128GB,White
+326,Xiaomi Pad 531,Xiaomi,Tablet,40600.0,7.0,4.2,51,"Xiaomi Xiaomi Pad 531 tablet with modern design, reliable performance and high quality.",6GB,512GB,Blue
+327,OnePlus Pad 568,OnePlus,Tablet,20900.0,5.0,3.7,55,"OnePlus OnePlus Pad 568 tablet with modern design, reliable performance and high quality.",16GB,512GB,Blue
+328,Tab P 442,Lenovo,Tablet,54000.0,25.0,4.7,81,"Lenovo Tab P 442 tablet with modern design, reliable performance and high quality.",8GB,256GB,White
+329,OnePlus Pad 590,OnePlus,Tablet,42100.0,17.0,3.8,45,"OnePlus OnePlus Pad 590 tablet with modern design, reliable performance and high quality.",12GB,1TB,Blue
+330,Galaxy Tab 485,Samsung,Tablet,38700.0,17.0,4.7,51,"Samsung Galaxy Tab 485 tablet with modern design, reliable performance and high quality.",16GB,128GB,Black
+331,OnePlus Pad 798,OnePlus,Tablet,88600.0,28.0,4.3,64,"OnePlus OnePlus Pad 798 tablet with modern design, reliable performance and high quality.",12GB,256GB,White
+332,Realme Pad 938,Realme,Tablet,96800.0,18.0,4.7,91,"Realme Realme Pad 938 tablet with modern design, reliable performance and high quality.",6GB,256GB,Silver
+333,Galaxy Tab 774,Samsung,Tablet,25700.0,30.0,4.6,53,"Samsung Galaxy Tab 774 tablet with modern design, reliable performance and high quality.",12GB,1TB,Black
+334,Xiaomi Pad 647,Xiaomi,Tablet,61800.0,27.0,4.9,58,"Xiaomi Xiaomi Pad 647 tablet with modern design, reliable performance and high quality.",4GB,256GB,Gray
+335,Realme Pad 211,Realme,Tablet,88700.0,26.0,3.9,50,"Realme Realme Pad 211 tablet with modern design, reliable performance and high quality.",16GB,64GB,White
+336,OnePlus Pad 870,OnePlus,Tablet,43900.0,18.0,4.9,18,"OnePlus OnePlus Pad 870 tablet with modern design, reliable performance and high quality.",4GB,256GB,Black
+337,Galaxy Tab 556,Samsung,Tablet,48300.0,29.0,4.1,91,"Samsung Galaxy Tab 556 tablet with modern design, reliable performance and high quality.",16GB,128GB,Gray
+338,Tab M 594,Lenovo,Tablet,20700.0,7.0,3.9,19,"Lenovo Tab M 594 tablet with modern design, reliable performance and high quality.",8GB,256GB,White
+339,Tab P 903,Lenovo,Tablet,31100.0,16.0,4.3,65,"Lenovo Tab P 903 tablet with modern design, reliable performance and high quality.",12GB,512GB,Black
+340,Tab M 407,Lenovo,Tablet,14500.0,8.0,4.7,7,"Lenovo Tab M 407 tablet with modern design, reliable performance and high quality.",4GB,128GB,Blue
+341,Realme Pad 628,Realme,Tablet,27800.0,15.0,4.3,76,"Realme Realme Pad 628 tablet with modern design, reliable performance and high quality.",12GB,128GB,Silver
+342,Redmi Pad 290,Xiaomi,Tablet,75500.0,17.0,4.5,8,"Xiaomi Redmi Pad 290 tablet with modern design, reliable performance and high quality.",6GB,512GB,Gray
+343,OnePlus Pad 498,OnePlus,Tablet,10400.0,11.0,4.6,40,"OnePlus OnePlus Pad 498 tablet with modern design, reliable performance and high quality.",16GB,64GB,Black
+344,OnePlus Pad 474,OnePlus,Tablet,43300.0,8.0,3.8,38,"OnePlus OnePlus Pad 474 tablet with modern design, reliable performance and high quality.",16GB,256GB,Silver
+345,OnePlus Pad 725,OnePlus,Tablet,50100.0,16.0,4.4,50,"OnePlus OnePlus Pad 725 tablet with modern design, reliable performance and high quality.",16GB,128GB,Silver
+346,Realme Pad 729,Realme,Tablet,70400.0,9.0,3.6,45,"Realme Realme Pad 729 tablet with modern design, reliable performance and high quality.",6GB,256GB,Black
+347,iPad 482,Apple,Tablet,81000.0,17.0,3.7,58,"Apple iPad 482 tablet with modern design, reliable performance and high quality.",6GB,1TB,Gray
+348,Xiaomi Pad 290,Xiaomi,Tablet,59800.0,27.0,4.5,87,"Xiaomi Xiaomi Pad 290 tablet with modern design, reliable performance and high quality.",16GB,128GB,White
+349,Xiaomi Pad 243,Xiaomi,Tablet,29100.0,19.0,4.0,84,"Xiaomi Xiaomi Pad 243 tablet with modern design, reliable performance and high quality.",8GB,64GB,Black
+350,Redmi Pad 299,Xiaomi,Tablet,93400.0,22.0,4.1,69,"Xiaomi Redmi Pad 299 tablet with modern design, reliable performance and high quality.",12GB,512GB,Silver
+351,Xiaomi Pad 600,Xiaomi,Tablet,27100.0,5.0,3.6,33,"Xiaomi Xiaomi Pad 600 tablet with modern design, reliable performance and high quality.",4GB,256GB,Blue
+352,Galaxy Tab 272,Samsung,Tablet,89900.0,28.0,4.2,68,"Samsung Galaxy Tab 272 tablet with modern design, reliable performance and high quality.",16GB,64GB,Gray
+353,OnePlus Pad 374,OnePlus,Tablet,89300.0,16.0,4.3,74,"OnePlus OnePlus Pad 374 tablet with modern design, reliable performance and high quality.",12GB,1TB,Black
+354,Galaxy Tab 204,Samsung,Tablet,85300.0,29.0,4.7,36,"Samsung Galaxy Tab 204 tablet with modern design, reliable performance and high quality.",4GB,512GB,Blue
+355,Tab P 982,Lenovo,Tablet,93600.0,8.0,3.6,35,"Lenovo Tab P 982 tablet with modern design, reliable performance and high quality.",16GB,256GB,White
+356,Realme Pad 269,Realme,Tablet,73000.0,11.0,3.7,31,"Realme Realme Pad 269 tablet with modern design, reliable performance and high quality.",16GB,256GB,Black
+357,OnePlus Pad 711,OnePlus,Tablet,65100.0,27.0,3.8,42,"OnePlus OnePlus Pad 711 tablet with modern design, reliable performance and high quality.",16GB,256GB,Blue
+358,OnePlus Pad 238,OnePlus,Tablet,86800.0,6.0,4.7,40,"OnePlus OnePlus Pad 238 tablet with modern design, reliable performance and high quality.",6GB,128GB,White
+359,Galaxy Tab 948,Samsung,Tablet,35300.0,26.0,4.6,55,"Samsung Galaxy Tab 948 tablet with modern design, reliable performance and high quality.",6GB,1TB,Silver
+360,Realme Pad 742,Realme,Tablet,52400.0,7.0,4.1,86,"Realme Realme Pad 742 tablet with modern design, reliable performance and high quality.",12GB,1TB,Black
+361,Realme Pad 811,Realme,Tablet,99800.0,20.0,4.1,46,"Realme Realme Pad 811 tablet with modern design, reliable performance and high quality.",4GB,64GB,Gray
+362,Realme Pad 750,Realme,Tablet,78000.0,7.0,4.5,73,"Realme Realme Pad 750 tablet with modern design, reliable performance and high quality.",6GB,512GB,Silver
+363,Galaxy Tab 374,Samsung,Tablet,43000.0,15.0,4.7,75,"Samsung Galaxy Tab 374 tablet with modern design, reliable performance and high quality.",6GB,1TB,Gray
+364,Xiaomi Pad 798,Xiaomi,Tablet,88000.0,8.0,3.6,85,"Xiaomi Xiaomi Pad 798 tablet with modern design, reliable performance and high quality.",4GB,64GB,Silver
+365,Galaxy Tab 567,Samsung,Tablet,10000.0,18.0,5.0,30,"Samsung Galaxy Tab 567 tablet with modern design, reliable performance and high quality.",8GB,128GB,White
+366,Tab M 770,Lenovo,Tablet,46900.0,16.0,3.9,90,"Lenovo Tab M 770 tablet with modern design, reliable performance and high quality.",4GB,512GB,White
+367,Realme Pad 843,Realme,Tablet,81600.0,18.0,4.6,88,"Realme Realme Pad 843 tablet with modern design, reliable performance and high quality.",4GB,64GB,Black
+368,Galaxy Tab 179,Samsung,Tablet,23500.0,21.0,4.4,92,"Samsung Galaxy Tab 179 tablet with modern design, reliable performance and high quality.",4GB,64GB,Silver
+369,Realme Pad 936,Realme,Tablet,22300.0,18.0,5.0,93,"Realme Realme Pad 936 tablet with modern design, reliable performance and high quality.",12GB,64GB,White
+370,Galaxy Tab 191,Samsung,Tablet,84800.0,8.0,4.7,45,"Samsung Galaxy Tab 191 tablet with modern design, reliable performance and high quality.",8GB,128GB,Blue
+371,Redmi Pad 756,Xiaomi,Tablet,79300.0,21.0,3.7,77,"Xiaomi Redmi Pad 756 tablet with modern design, reliable performance and high quality.",16GB,128GB,Black
+372,Xiaomi Pad 839,Xiaomi,Tablet,31800.0,9.0,4.4,57,"Xiaomi Xiaomi Pad 839 tablet with modern design, reliable performance and high quality.",12GB,128GB,Gray
+373,iPad 243,Apple,Tablet,87000.0,28.0,3.7,54,"Apple iPad 243 tablet with modern design, reliable performance and high quality.",12GB,256GB,Blue
+374,Galaxy Tab 383,Samsung,Tablet,76000.0,22.0,3.6,81,"Samsung Galaxy Tab 383 tablet with modern design, reliable performance and high quality.",16GB,256GB,Gray
+375,Realme Pad 968,Realme,Tablet,96700.0,14.0,4.5,31,"Realme Realme Pad 968 tablet with modern design, reliable performance and high quality.",16GB,1TB,Gray
+376,Galaxy Tab 402,Samsung,Tablet,76100.0,30.0,3.6,35,"Samsung Galaxy Tab 402 tablet with modern design, reliable performance and high quality.",12GB,64GB,Silver
+377,Galaxy Tab 753,Samsung,Tablet,70800.0,5.0,3.6,51,"Samsung Galaxy Tab 753 tablet with modern design, reliable performance and high quality.",6GB,512GB,Blue
+378,OnePlus Pad 881,OnePlus,Tablet,58200.0,29.0,4.9,14,"OnePlus OnePlus Pad 881 tablet with modern design, reliable performance and high quality.",16GB,64GB,Black
+379,iPad Air 320,Apple,Tablet,14000.0,30.0,4.9,55,"Apple iPad Air 320 tablet with modern design, reliable performance and high quality.",8GB,1TB,Gray
+380,Xiaomi Pad 818,Xiaomi,Tablet,51100.0,22.0,3.6,73,"Xiaomi Xiaomi Pad 818 tablet with modern design, reliable performance and high quality.",6GB,256GB,Gray
+381,iPad Air 180,Apple,Tablet,62300.0,30.0,4.9,24,"Apple iPad Air 180 tablet with modern design, reliable performance and high quality.",8GB,512GB,Gray
+382,OnePlus Pad 417,OnePlus,Tablet,81500.0,12.0,4.2,12,"OnePlus OnePlus Pad 417 tablet with modern design, reliable performance and high quality.",4GB,512GB,White
+383,iPad Air 726,Apple,Tablet,72300.0,26.0,3.6,99,"Apple iPad Air 726 tablet with modern design, reliable performance and high quality.",4GB,64GB,White
+384,Realme Pad 818,Realme,Tablet,11100.0,16.0,3.7,71,"Realme Realme Pad 818 tablet with modern design, reliable performance and high quality.",8GB,128GB,Gray
+385,Tab M 867,Lenovo,Tablet,89900.0,28.0,4.8,20,"Lenovo Tab M 867 tablet with modern design, reliable performance and high quality.",8GB,512GB,Black
+386,Tab M 369,Lenovo,Tablet,82900.0,25.0,5.0,14,"Lenovo Tab M 369 tablet with modern design, reliable performance and high quality.",12GB,1TB,Silver
+387,Tab M 611,Lenovo,Tablet,97900.0,16.0,4.4,25,"Lenovo Tab M 611 tablet with modern design, reliable performance and high quality.",4GB,1TB,Blue
+388,Realme Pad 333,Realme,Tablet,85800.0,6.0,4.3,6,"Realme Realme Pad 333 tablet with modern design, reliable performance and high quality.",4GB,512GB,White
+389,Tab P 253,Lenovo,Tablet,28300.0,6.0,4.9,75,"Lenovo Tab P 253 tablet with modern design, reliable performance and high quality.",6GB,256GB,Silver
+390,Galaxy Tab 837,Samsung,Tablet,42700.0,7.0,3.9,78,"Samsung Galaxy Tab 837 tablet with modern design, reliable performance and high quality.",4GB,1TB,Blue
+391,Realme Pad 283,Realme,Tablet,32800.0,6.0,4.7,56,"Realme Realme Pad 283 tablet with modern design, reliable performance and high quality.",12GB,256GB,Black
+392,Tab P 188,Lenovo,Tablet,66600.0,16.0,4.2,30,"Lenovo Tab P 188 tablet with modern design, reliable performance and high quality.",16GB,256GB,Blue
+393,Realme Pad 575,Realme,Tablet,47700.0,20.0,4.4,30,"Realme Realme Pad 575 tablet with modern design, reliable performance and high quality.",6GB,128GB,Gray
+394,iPad Air 124,Apple,Tablet,33800.0,25.0,4.3,93,"Apple iPad Air 124 tablet with modern design, reliable performance and high quality.",8GB,64GB,Black
+395,Realme Pad 969,Realme,Tablet,85500.0,8.0,4.6,31,"Realme Realme Pad 969 tablet with modern design, reliable performance and high quality.",6GB,512GB,Gray
+396,Redmi Pad 245,Xiaomi,Tablet,82800.0,6.0,3.9,34,"Xiaomi Redmi Pad 245 tablet with modern design, reliable performance and high quality.",12GB,256GB,Gray
+397,Redmi Pad 694,Xiaomi,Tablet,19700.0,25.0,4.3,55,"Xiaomi Redmi Pad 694 tablet with modern design, reliable performance and high quality.",16GB,1TB,Black
+398,iPad Air 778,Apple,Tablet,23300.0,13.0,3.9,45,"Apple iPad Air 778 tablet with modern design, reliable performance and high quality.",8GB,256GB,Silver
+399,Xiaomi Pad 339,Xiaomi,Tablet,17600.0,9.0,4.9,79,"Xiaomi Xiaomi Pad 339 tablet with modern design, reliable performance and high quality.",6GB,64GB,Black
+400,Galaxy Tab 577,Samsung,Tablet,42100.0,22.0,4.1,50,"Samsung Galaxy Tab 577 tablet with modern design, reliable performance and high quality.",12GB,256GB,White
+401,OnePlus TV 972,OnePlus,Television,64100.0,30.0,3.6,92,"OnePlus OnePlus TV 972 television with modern design, reliable performance and high quality.",,,Blue
+402,Mi TV 320,Mi,Television,149200.0,27.0,3.7,36,"Mi Mi TV 320 television with modern design, reliable performance and high quality.",,,Blue
+403,OnePlus TV 793,OnePlus,Television,137400.0,10.0,3.9,8,"OnePlus OnePlus TV 793 television with modern design, reliable performance and high quality.",,,Silver
+404,OnePlus TV 196,OnePlus,Television,204200.0,30.0,3.7,22,"OnePlus OnePlus TV 196 television with modern design, reliable performance and high quality.",,,Black
+405,Crystal UHD 950,Samsung,Television,106000.0,17.0,3.7,52,"Samsung Crystal UHD 950 television with modern design, reliable performance and high quality.",,,Black
+406,TCL Smart TV 932,TCL,Television,45700.0,7.0,3.5,30,"TCL TCL Smart TV 932 television with modern design, reliable performance and high quality.",,,Silver
+407,OLED 967,LG,Television,150800.0,19.0,3.7,11,"LG OLED 967 television with modern design, reliable performance and high quality.",,,White
+408,TCL Smart TV 941,TCL,Television,176700.0,17.0,4.2,92,"TCL TCL Smart TV 941 television with modern design, reliable performance and high quality.",,,Silver
+409,NanoCell 319,LG,Television,91600.0,19.0,3.9,24,"LG NanoCell 319 television with modern design, reliable performance and high quality.",,,Black
+410,TCL QLED 762,TCL,Television,135800.0,22.0,4.2,66,"TCL TCL QLED 762 television with modern design, reliable performance and high quality.",,,Black
+411,Neo QLED 492,Samsung,Television,71200.0,25.0,4.1,72,"Samsung Neo QLED 492 television with modern design, reliable performance and high quality.",,,White
+412,Mi TV 491,Mi,Television,162000.0,30.0,4.2,67,"Mi Mi TV 491 television with modern design, reliable performance and high quality.",,,Blue
+413,TCL Smart TV 497,TCL,Television,125700.0,15.0,3.8,81,"TCL TCL Smart TV 497 television with modern design, reliable performance and high quality.",,,White
+414,Neo QLED 159,Samsung,Television,208200.0,29.0,4.3,79,"Samsung Neo QLED 159 television with modern design, reliable performance and high quality.",,,White
+415,OLED 353,LG,Television,113700.0,30.0,3.9,99,"LG OLED 353 television with modern design, reliable performance and high quality.",,,Black
+416,UHD 966,LG,Television,174000.0,10.0,4.0,27,"LG UHD 966 television with modern design, reliable performance and high quality.",,,White
+417,TCL Smart TV 925,TCL,Television,161900.0,5.0,4.9,95,"TCL TCL Smart TV 925 television with modern design, reliable performance and high quality.",,,Blue
+418,TCL QLED 676,TCL,Television,92100.0,30.0,4.8,68,"TCL TCL QLED 676 television with modern design, reliable performance and high quality.",,,Gray
+419,Bravia 602,Sony,Television,30500.0,12.0,3.6,82,"Sony Bravia 602 television with modern design, reliable performance and high quality.",,,White
+420,QLED 589,Samsung,Television,15200.0,24.0,4.0,30,"Samsung QLED 589 television with modern design, reliable performance and high quality.",,,White
+421,Bravia 921,Sony,Television,147500.0,9.0,3.6,80,"Sony Bravia 921 television with modern design, reliable performance and high quality.",,,White
+422,QLED 981,Samsung,Television,164400.0,16.0,4.9,95,"Samsung QLED 981 television with modern design, reliable performance and high quality.",,,Silver
+423,TCL QLED 444,TCL,Television,138600.0,10.0,4.0,98,"TCL TCL QLED 444 television with modern design, reliable performance and high quality.",,,Silver
+424,Mi TV 764,Mi,Television,144900.0,22.0,3.8,93,"Mi Mi TV 764 television with modern design, reliable performance and high quality.",,,Gray
+425,Bravia 781,Sony,Television,86800.0,28.0,4.1,93,"Sony Bravia 781 television with modern design, reliable performance and high quality.",,,Blue
+426,OLED 846,LG,Television,15700.0,23.0,4.9,55,"LG OLED 846 television with modern design, reliable performance and high quality.",,,Gray
+427,Crystal UHD 716,Samsung,Television,145300.0,24.0,4.9,33,"Samsung Crystal UHD 716 television with modern design, reliable performance and high quality.",,,Gray
+428,Neo QLED 244,Samsung,Television,150600.0,12.0,4.6,49,"Samsung Neo QLED 244 television with modern design, reliable performance and high quality.",,,Blue
+429,UHD 190,LG,Television,152500.0,13.0,4.2,31,"LG UHD 190 television with modern design, reliable performance and high quality.",,,White
+430,Mi TV 458,Mi,Television,120100.0,28.0,4.7,5,"Mi Mi TV 458 television with modern design, reliable performance and high quality.",,,Black
+431,OnePlus TV 850,OnePlus,Television,186800.0,18.0,5.0,68,"OnePlus OnePlus TV 850 television with modern design, reliable performance and high quality.",,,Silver
+432,Bravia 203,Sony,Television,211300.0,23.0,4.7,88,"Sony Bravia 203 television with modern design, reliable performance and high quality.",,,White
+433,NanoCell 175,LG,Television,28600.0,15.0,3.9,38,"LG NanoCell 175 television with modern design, reliable performance and high quality.",,,Black
+434,Neo QLED 274,Samsung,Television,168700.0,7.0,3.7,75,"Samsung Neo QLED 274 television with modern design, reliable performance and high quality.",,,Black
+435,Bravia 821,Sony,Television,27600.0,25.0,4.1,26,"Sony Bravia 821 television with modern design, reliable performance and high quality.",,,Gray
+436,OnePlus TV 154,OnePlus,Television,56400.0,11.0,4.0,57,"OnePlus OnePlus TV 154 television with modern design, reliable performance and high quality.",,,Gray
+437,Mi TV 776,Mi,Television,130300.0,8.0,3.9,11,"Mi Mi TV 776 television with modern design, reliable performance and high quality.",,,Silver
+438,TCL Smart TV 257,TCL,Television,37300.0,18.0,4.0,16,"TCL TCL Smart TV 257 television with modern design, reliable performance and high quality.",,,Blue
+439,Mi TV 304,Mi,Television,54700.0,10.0,3.5,86,"Mi Mi TV 304 television with modern design, reliable performance and high quality.",,,Blue
+440,Neo QLED 964,Samsung,Television,62300.0,17.0,4.0,65,"Samsung Neo QLED 964 television with modern design, reliable performance and high quality.",,,Silver
+441,Mi TV 193,Mi,Television,237800.0,16.0,4.1,53,"Mi Mi TV 193 television with modern design, reliable performance and high quality.",,,Blue
+442,NanoCell 145,LG,Television,122800.0,13.0,4.2,33,"LG NanoCell 145 television with modern design, reliable performance and high quality.",,,Blue
+443,TCL QLED 254,TCL,Television,54600.0,16.0,3.6,74,"TCL TCL QLED 254 television with modern design, reliable performance and high quality.",,,Silver
+444,TCL QLED 666,TCL,Television,39900.0,21.0,4.8,58,"TCL TCL QLED 666 television with modern design, reliable performance and high quality.",,,Gray
+445,Mi TV 686,Mi,Television,111500.0,7.0,4.2,55,"Mi Mi TV 686 television with modern design, reliable performance and high quality.",,,Black
+446,TCL QLED 223,TCL,Television,198900.0,10.0,3.8,32,"TCL TCL QLED 223 television with modern design, reliable performance and high quality.",,,White
+447,OLED 533,LG,Television,47000.0,18.0,5.0,30,"LG OLED 533 television with modern design, reliable performance and high quality.",,,White
+448,TCL Smart TV 427,TCL,Television,42400.0,22.0,3.6,55,"TCL TCL Smart TV 427 television with modern design, reliable performance and high quality.",,,Gray
+449,Bravia 632,Sony,Television,202600.0,5.0,4.9,94,"Sony Bravia 632 television with modern design, reliable performance and high quality.",,,Gray
+450,TCL Smart TV 215,TCL,Television,184700.0,23.0,3.7,80,"TCL TCL Smart TV 215 television with modern design, reliable performance and high quality.",,,Gray
+451,Crystal UHD 676,Samsung,Television,56300.0,22.0,4.7,49,"Samsung Crystal UHD 676 television with modern design, reliable performance and high quality.",,,Silver
+452,Bravia 770,Sony,Television,213800.0,20.0,4.4,9,"Sony Bravia 770 television with modern design, reliable performance and high quality.",,,White
+453,Bravia 247,Sony,Television,179500.0,15.0,3.6,93,"Sony Bravia 247 television with modern design, reliable performance and high quality.",,,White
+454,QLED 586,Samsung,Television,125000.0,5.0,4.8,48,"Samsung QLED 586 television with modern design, reliable performance and high quality.",,,Blue
+455,Bravia 963,Sony,Television,216300.0,26.0,4.8,17,"Sony Bravia 963 television with modern design, reliable performance and high quality.",,,White
+456,NanoCell 861,LG,Television,196400.0,15.0,4.7,39,"LG NanoCell 861 television with modern design, reliable performance and high quality.",,,Silver
+457,TCL QLED 292,TCL,Television,195900.0,18.0,3.8,99,"TCL TCL QLED 292 television with modern design, reliable performance and high quality.",,,Silver
+458,TCL Smart TV 940,TCL,Television,38000.0,10.0,4.3,13,"TCL TCL Smart TV 940 television with modern design, reliable performance and high quality.",,,Blue
+459,Mi TV 238,Mi,Television,229700.0,5.0,4.8,27,"Mi Mi TV 238 television with modern design, reliable performance and high quality.",,,White
+460,OLED 355,LG,Television,28500.0,16.0,4.2,95,"LG OLED 355 television with modern design, reliable performance and high quality.",,,White
+461,Bravia 943,Sony,Television,205100.0,25.0,4.3,20,"Sony Bravia 943 television with modern design, reliable performance and high quality.",,,Black
+462,NanoCell 600,LG,Television,197700.0,20.0,3.8,80,"LG NanoCell 600 television with modern design, reliable performance and high quality.",,,Gray
+463,Bravia 267,Sony,Television,120900.0,27.0,4.6,16,"Sony Bravia 267 television with modern design, reliable performance and high quality.",,,Blue
+464,Neo QLED 150,Samsung,Television,81700.0,29.0,4.8,32,"Samsung Neo QLED 150 television with modern design, reliable performance and high quality.",,,White
+465,Mi TV 793,Mi,Television,99600.0,18.0,3.9,70,"Mi Mi TV 793 television with modern design, reliable performance and high quality.",,,Black
+466,Mi TV 585,Mi,Television,69100.0,24.0,4.5,6,"Mi Mi TV 585 television with modern design, reliable performance and high quality.",,,White
+467,Bravia 829,Sony,Television,127700.0,17.0,4.1,49,"Sony Bravia 829 television with modern design, reliable performance and high quality.",,,Silver
+468,Bravia 577,Sony,Television,138700.0,24.0,4.5,55,"Sony Bravia 577 television with modern design, reliable performance and high quality.",,,Gray
+469,Crystal UHD 623,Samsung,Television,168200.0,24.0,4.3,82,"Samsung Crystal UHD 623 television with modern design, reliable performance and high quality.",,,Blue
+470,Bravia 593,Sony,Television,41100.0,13.0,4.0,86,"Sony Bravia 593 television with modern design, reliable performance and high quality.",,,Blue
+471,Bravia 771,Sony,Television,137300.0,21.0,3.8,35,"Sony Bravia 771 television with modern design, reliable performance and high quality.",,,Black
+472,TCL Smart TV 776,TCL,Television,145900.0,28.0,4.5,8,"TCL TCL Smart TV 776 television with modern design, reliable performance and high quality.",,,Silver
+473,Bravia 528,Sony,Television,180700.0,6.0,4.1,79,"Sony Bravia 528 television with modern design, reliable performance and high quality.",,,Gray
+474,NanoCell 843,LG,Television,106000.0,25.0,4.5,65,"LG NanoCell 843 television with modern design, reliable performance and high quality.",,,Blue
+475,TCL Smart TV 965,TCL,Television,84600.0,22.0,4.8,28,"TCL TCL Smart TV 965 television with modern design, reliable performance and high quality.",,,Blue
+476,Neo QLED 231,Samsung,Television,120900.0,22.0,4.6,28,"Samsung Neo QLED 231 television with modern design, reliable performance and high quality.",,,Blue
+477,Mi TV 327,Mi,Television,160500.0,14.0,3.8,58,"Mi Mi TV 327 television with modern design, reliable performance and high quality.",,,Blue
+478,Bravia 699,Sony,Television,135400.0,8.0,4.2,65,"Sony Bravia 699 television with modern design, reliable performance and high quality.",,,Black
+479,Mi TV 583,Mi,Television,94600.0,26.0,4.3,53,"Mi Mi TV 583 television with modern design, reliable performance and high quality.",,,Gray
+480,Bravia 155,Sony,Television,76700.0,11.0,3.7,48,"Sony Bravia 155 television with modern design, reliable performance and high quality.",,,Silver
+481,HERO 246,GoPro,Camera,149500.0,10.0,4.8,15,"GoPro HERO 246 camera with modern design, reliable performance and high quality.",,,Silver
+482,Alpha 420,Sony,Camera,279800.0,19.0,3.6,40,"Sony Alpha 420 camera with modern design, reliable performance and high quality.",,,White
+483,Z 601,Nikon,Camera,56000.0,18.0,3.7,86,"Nikon Z 601 camera with modern design, reliable performance and high quality.",,,Silver
+484,X-S 588,Fujifilm,Camera,177000.0,22.0,3.5,30,"Fujifilm X-S 588 camera with modern design, reliable performance and high quality.",,,Blue
+485,PowerShot 875,Canon,Camera,237500.0,26.0,3.8,5,"Canon PowerShot 875 camera with modern design, reliable performance and high quality.",,,White
+486,D 419,Nikon,Camera,72800.0,21.0,3.7,80,"Nikon D 419 camera with modern design, reliable performance and high quality.",,,Blue
+487,Z 943,Nikon,Camera,38700.0,14.0,3.9,63,"Nikon Z 943 camera with modern design, reliable performance and high quality.",,,Gray
+488,HERO 544,GoPro,Camera,74800.0,20.0,4.0,50,"GoPro HERO 544 camera with modern design, reliable performance and high quality.",,,White
+489,D 119,Nikon,Camera,113500.0,9.0,3.8,32,"Nikon D 119 camera with modern design, reliable performance and high quality.",,,Black
+490,HERO 226,GoPro,Camera,170100.0,30.0,4.6,9,"GoPro HERO 226 camera with modern design, reliable performance and high quality.",,,Silver
+491,Lumix 889,Panasonic,Camera,239000.0,24.0,4.4,11,"Panasonic Lumix 889 camera with modern design, reliable performance and high quality.",,,Black
+492,Lumix 149,Panasonic,Camera,67400.0,17.0,4.1,20,"Panasonic Lumix 149 camera with modern design, reliable performance and high quality.",,,Gray
+493,Cyber-shot 818,Sony,Camera,82700.0,26.0,3.8,85,"Sony Cyber-shot 818 camera with modern design, reliable performance and high quality.",,,Black
+494,Cyber-shot 777,Sony,Camera,61300.0,13.0,4.5,84,"Sony Cyber-shot 777 camera with modern design, reliable performance and high quality.",,,Gray
+495,Lumix 528,Panasonic,Camera,62900.0,24.0,4.3,20,"Panasonic Lumix 528 camera with modern design, reliable performance and high quality.",,,Blue
+496,EOS 609,Canon,Camera,101300.0,29.0,4.4,38,"Canon EOS 609 camera with modern design, reliable performance and high quality.",,,Gray
+497,D 820,Nikon,Camera,187800.0,6.0,3.9,75,"Nikon D 820 camera with modern design, reliable performance and high quality.",,,Silver
+498,D 438,Nikon,Camera,116000.0,26.0,3.5,16,"Nikon D 438 camera with modern design, reliable performance and high quality.",,,Black
+499,HERO 252,GoPro,Camera,56800.0,7.0,4.7,97,"GoPro HERO 252 camera with modern design, reliable performance and high quality.",,,Black
+500,Alpha 567,Sony,Camera,141200.0,6.0,3.9,17,"Sony Alpha 567 camera with modern design, reliable performance and high quality.",,,White
+501,PowerShot 468,Canon,Camera,297200.0,28.0,4.0,19,"Canon PowerShot 468 camera with modern design, reliable performance and high quality.",,,Black
+502,EOS 972,Canon,Camera,76600.0,10.0,4.5,47,"Canon EOS 972 camera with modern design, reliable performance and high quality.",,,Blue
+503,X-S 999,Fujifilm,Camera,58000.0,15.0,4.1,28,"Fujifilm X-S 999 camera with modern design, reliable performance and high quality.",,,Black
+504,X-S 567,Fujifilm,Camera,131300.0,27.0,4.8,66,"Fujifilm X-S 567 camera with modern design, reliable performance and high quality.",,,Silver
+505,Lumix 215,Panasonic,Camera,74200.0,6.0,4.5,25,"Panasonic Lumix 215 camera with modern design, reliable performance and high quality.",,,Black
+506,X-S 921,Fujifilm,Camera,253000.0,10.0,4.5,83,"Fujifilm X-S 921 camera with modern design, reliable performance and high quality.",,,Silver
+507,Alpha 983,Sony,Camera,73500.0,20.0,4.2,19,"Sony Alpha 983 camera with modern design, reliable performance and high quality.",,,Silver
+508,X-T 164,Fujifilm,Camera,127100.0,5.0,4.5,95,"Fujifilm X-T 164 camera with modern design, reliable performance and high quality.",,,Gray
+509,Lumix 785,Panasonic,Camera,158500.0,27.0,4.3,94,"Panasonic Lumix 785 camera with modern design, reliable performance and high quality.",,,Gray
+510,PowerShot 777,Canon,Camera,121800.0,26.0,4.2,91,"Canon PowerShot 777 camera with modern design, reliable performance and high quality.",,,Silver
+511,Z 111,Nikon,Camera,283500.0,21.0,4.9,65,"Nikon Z 111 camera with modern design, reliable performance and high quality.",,,Silver
+512,Z 869,Nikon,Camera,221300.0,15.0,4.0,40,"Nikon Z 869 camera with modern design, reliable performance and high quality.",,,Black
+513,HERO 663,GoPro,Camera,283500.0,12.0,4.1,15,"GoPro HERO 663 camera with modern design, reliable performance and high quality.",,,Silver
+514,X-S 190,Fujifilm,Camera,224100.0,8.0,4.2,68,"Fujifilm X-S 190 camera with modern design, reliable performance and high quality.",,,Black
+515,PowerShot 522,Canon,Camera,34600.0,5.0,4.3,16,"Canon PowerShot 522 camera with modern design, reliable performance and high quality.",,,Gray
+516,HERO 620,GoPro,Camera,250300.0,26.0,3.8,63,"GoPro HERO 620 camera with modern design, reliable performance and high quality.",,,Blue
+517,Alpha 936,Sony,Camera,111300.0,15.0,4.8,76,"Sony Alpha 936 camera with modern design, reliable performance and high quality.",,,Gray
+518,HERO 833,GoPro,Camera,289100.0,19.0,4.0,19,"GoPro HERO 833 camera with modern design, reliable performance and high quality.",,,Black
+519,Lumix 102,Panasonic,Camera,159800.0,25.0,4.0,42,"Panasonic Lumix 102 camera with modern design, reliable performance and high quality.",,,Gray
+520,HERO 818,GoPro,Camera,63500.0,10.0,3.6,68,"GoPro HERO 818 camera with modern design, reliable performance and high quality.",,,White
+521,Lumix 209,Panasonic,Camera,124100.0,11.0,4.4,20,"Panasonic Lumix 209 camera with modern design, reliable performance and high quality.",,,Silver
+522,D 944,Nikon,Camera,98000.0,8.0,4.6,58,"Nikon D 944 camera with modern design, reliable performance and high quality.",,,Black
+523,Lumix 890,Panasonic,Camera,204500.0,23.0,4.2,69,"Panasonic Lumix 890 camera with modern design, reliable performance and high quality.",,,White
+524,X-T 643,Fujifilm,Camera,39800.0,18.0,4.3,79,"Fujifilm X-T 643 camera with modern design, reliable performance and high quality.",,,Silver
+525,HERO 808,GoPro,Camera,256900.0,9.0,3.8,18,"GoPro HERO 808 camera with modern design, reliable performance and high quality.",,,Silver
+526,Lumix 616,Panasonic,Camera,177500.0,24.0,4.1,93,"Panasonic Lumix 616 camera with modern design, reliable performance and high quality.",,,White
+527,Cyber-shot 451,Sony,Camera,140400.0,9.0,4.2,22,"Sony Cyber-shot 451 camera with modern design, reliable performance and high quality.",,,Silver
+528,HERO 963,GoPro,Camera,244300.0,27.0,4.8,99,"GoPro HERO 963 camera with modern design, reliable performance and high quality.",,,Gray
+529,Lumix 305,Panasonic,Camera,105800.0,14.0,4.4,92,"Panasonic Lumix 305 camera with modern design, reliable performance and high quality.",,,Blue
+530,Lumix 827,Panasonic,Camera,286200.0,10.0,5.0,69,"Panasonic Lumix 827 camera with modern design, reliable performance and high quality.",,,Gray
+531,PowerShot 675,Canon,Camera,216700.0,26.0,4.4,95,"Canon PowerShot 675 camera with modern design, reliable performance and high quality.",,,Silver
+532,Lumix 998,Panasonic,Camera,193000.0,21.0,4.7,18,"Panasonic Lumix 998 camera with modern design, reliable performance and high quality.",,,Black
+533,X-T 154,Fujifilm,Camera,294500.0,13.0,3.6,25,"Fujifilm X-T 154 camera with modern design, reliable performance and high quality.",,,Blue
+534,Lumix 249,Panasonic,Camera,45400.0,14.0,4.5,31,"Panasonic Lumix 249 camera with modern design, reliable performance and high quality.",,,Gray
+535,PowerShot 933,Canon,Camera,205300.0,26.0,3.7,99,"Canon PowerShot 933 camera with modern design, reliable performance and high quality.",,,Gray
+536,D 343,Nikon,Camera,229200.0,30.0,4.7,94,"Nikon D 343 camera with modern design, reliable performance and high quality.",,,Blue
+537,Lumix 490,Panasonic,Camera,178700.0,30.0,4.1,92,"Panasonic Lumix 490 camera with modern design, reliable performance and high quality.",,,Blue
+538,HERO 113,GoPro,Camera,122900.0,29.0,3.8,61,"GoPro HERO 113 camera with modern design, reliable performance and high quality.",,,White
+539,Lumix 873,Panasonic,Camera,261000.0,24.0,4.3,30,"Panasonic Lumix 873 camera with modern design, reliable performance and high quality.",,,White
+540,Cyber-shot 281,Sony,Camera,299600.0,10.0,3.6,99,"Sony Cyber-shot 281 camera with modern design, reliable performance and high quality.",,,Gray
+541,PowerShot 141,Canon,Camera,195500.0,13.0,3.9,21,"Canon PowerShot 141 camera with modern design, reliable performance and high quality.",,,White
+542,HERO 105,GoPro,Camera,155300.0,9.0,4.2,10,"GoPro HERO 105 camera with modern design, reliable performance and high quality.",,,White
+543,Alpha 892,Sony,Camera,276100.0,26.0,4.4,43,"Sony Alpha 892 camera with modern design, reliable performance and high quality.",,,Silver
+544,HERO 174,GoPro,Camera,150100.0,10.0,4.3,71,"GoPro HERO 174 camera with modern design, reliable performance and high quality.",,,Black
+545,HERO 525,GoPro,Camera,242400.0,7.0,4.3,49,"GoPro HERO 525 camera with modern design, reliable performance and high quality.",,,White
+546,D 439,Nikon,Camera,167700.0,29.0,3.9,84,"Nikon D 439 camera with modern design, reliable performance and high quality.",,,Gray
+547,X-T 217,Fujifilm,Camera,293900.0,12.0,4.0,87,"Fujifilm X-T 217 camera with modern design, reliable performance and high quality.",,,Gray
+548,HERO 140,GoPro,Camera,299500.0,17.0,4.8,19,"GoPro HERO 140 camera with modern design, reliable performance and high quality.",,,Silver
+549,Cyber-shot 125,Sony,Camera,231700.0,16.0,4.7,70,"Sony Cyber-shot 125 camera with modern design, reliable performance and high quality.",,,Gray
+550,X-S 144,Fujifilm,Camera,141400.0,11.0,4.8,46,"Fujifilm X-S 144 camera with modern design, reliable performance and high quality.",,,Gray
+551,EOS 271,Canon,Camera,240300.0,25.0,4.3,13,"Canon EOS 271 camera with modern design, reliable performance and high quality.",,,White
+552,Lumix 985,Panasonic,Camera,193700.0,11.0,4.8,73,"Panasonic Lumix 985 camera with modern design, reliable performance and high quality.",,,Silver
+553,Lumix 864,Panasonic,Camera,82900.0,27.0,3.5,47,"Panasonic Lumix 864 camera with modern design, reliable performance and high quality.",,,Black
+554,EOS 155,Canon,Camera,92900.0,22.0,4.7,14,"Canon EOS 155 camera with modern design, reliable performance and high quality.",,,Gray
+555,D 517,Nikon,Camera,178900.0,17.0,4.2,60,"Nikon D 517 camera with modern design, reliable performance and high quality.",,,Blue
+556,PowerShot 789,Canon,Camera,68400.0,25.0,4.3,97,"Canon PowerShot 789 camera with modern design, reliable performance and high quality.",,,Gray
+557,EOS 817,Canon,Camera,49700.0,21.0,4.0,18,"Canon EOS 817 camera with modern design, reliable performance and high quality.",,,Blue
+558,Lumix 721,Panasonic,Camera,55400.0,19.0,3.9,53,"Panasonic Lumix 721 camera with modern design, reliable performance and high quality.",,,Silver
+559,Lumix 585,Panasonic,Camera,84000.0,9.0,4.3,100,"Panasonic Lumix 585 camera with modern design, reliable performance and high quality.",,,Silver
+560,HERO 749,GoPro,Camera,79000.0,30.0,3.9,98,"GoPro HERO 749 camera with modern design, reliable performance and high quality.",,,Blue
+561,PlayStation 5 226,Sony,Gaming,23500.0,24.0,3.5,55,"Sony PlayStation 5 226 gaming with modern design, reliable performance and high quality.",,,Gray
+562,Legion Gaming 412,Lenovo,Gaming,58000.0,28.0,4.6,49,"Lenovo Legion Gaming 412 gaming with modern design, reliable performance and high quality.",,,White
+563,ROG Gaming 264,Asus,Gaming,52600.0,13.0,3.8,29,"Asus ROG Gaming 264 gaming with modern design, reliable performance and high quality.",,,Black
+564,Xbox Series X 971,Microsoft,Gaming,127400.0,22.0,4.2,14,"Microsoft Xbox Series X 971 gaming with modern design, reliable performance and high quality.",,,Blue
+565,Nitro Gaming 356,Acer,Gaming,35100.0,23.0,3.8,67,"Acer Nitro Gaming 356 gaming with modern design, reliable performance and high quality.",,,Blue
+566,Nintendo Switch 787,Nintendo,Gaming,149200.0,14.0,3.9,84,"Nintendo Nintendo Switch 787 gaming with modern design, reliable performance and high quality.",,,Black
+567,Xbox Series S 597,Microsoft,Gaming,107200.0,26.0,4.0,44,"Microsoft Xbox Series S 597 gaming with modern design, reliable performance and high quality.",,,Gray
+568,Xbox Series S 927,Microsoft,Gaming,79700.0,10.0,4.9,5,"Microsoft Xbox Series S 927 gaming with modern design, reliable performance and high quality.",,,Blue
+569,Xbox Series X 829,Microsoft,Gaming,146200.0,16.0,4.2,22,"Microsoft Xbox Series X 829 gaming with modern design, reliable performance and high quality.",,,Blue
+570,ROG Gaming 556,Asus,Gaming,88400.0,20.0,4.7,75,"Asus ROG Gaming 556 gaming with modern design, reliable performance and high quality.",,,Black
+571,Xbox Series X 961,Microsoft,Gaming,72400.0,9.0,4.8,73,"Microsoft Xbox Series X 961 gaming with modern design, reliable performance and high quality.",,,White
+572,Nintendo Switch 844,Nintendo,Gaming,30400.0,21.0,4.8,85,"Nintendo Nintendo Switch 844 gaming with modern design, reliable performance and high quality.",,,Black
+573,Legion Gaming 887,Lenovo,Gaming,135800.0,6.0,3.8,75,"Lenovo Legion Gaming 887 gaming with modern design, reliable performance and high quality.",,,Blue
+574,Legion Gaming 769,Lenovo,Gaming,45400.0,12.0,4.0,80,"Lenovo Legion Gaming 769 gaming with modern design, reliable performance and high quality.",,,Blue
+575,Xbox Series S 613,Microsoft,Gaming,119500.0,16.0,3.6,69,"Microsoft Xbox Series S 613 gaming with modern design, reliable performance and high quality.",,,Black
+576,Nitro Gaming 968,Acer,Gaming,140700.0,29.0,4.5,70,"Acer Nitro Gaming 968 gaming with modern design, reliable performance and high quality.",,,White
+577,ROG Gaming 283,Asus,Gaming,130900.0,26.0,4.9,23,"Asus ROG Gaming 283 gaming with modern design, reliable performance and high quality.",,,Silver
+578,Nintendo Switch 324,Nintendo,Gaming,114800.0,13.0,3.8,52,"Nintendo Nintendo Switch 324 gaming with modern design, reliable performance and high quality.",,,White
+579,PlayStation 5 630,Sony,Gaming,88900.0,19.0,4.1,10,"Sony PlayStation 5 630 gaming with modern design, reliable performance and high quality.",,,Black
+580,Nitro Gaming 205,Acer,Gaming,121700.0,13.0,4.5,99,"Acer Nitro Gaming 205 gaming with modern design, reliable performance and high quality.",,,Blue
+581,Legion Gaming 485,Lenovo,Gaming,148800.0,23.0,4.1,88,"Lenovo Legion Gaming 485 gaming with modern design, reliable performance and high quality.",,,Black
+582,Xbox Series S 461,Microsoft,Gaming,85600.0,20.0,4.2,82,"Microsoft Xbox Series S 461 gaming with modern design, reliable performance and high quality.",,,Black
+583,Legion Gaming 550,Lenovo,Gaming,48900.0,21.0,3.8,87,"Lenovo Legion Gaming 550 gaming with modern design, reliable performance and high quality.",,,Blue
+584,Xbox Series X 291,Microsoft,Gaming,47200.0,27.0,4.0,20,"Microsoft Xbox Series X 291 gaming with modern design, reliable performance and high quality.",,,White
+585,ROG Gaming 837,Asus,Gaming,38200.0,20.0,4.2,66,"Asus ROG Gaming 837 gaming with modern design, reliable performance and high quality.",,,White
+586,Legion Gaming 762,Lenovo,Gaming,99100.0,6.0,3.5,21,"Lenovo Legion Gaming 762 gaming with modern design, reliable performance and high quality.",,,Gray
+587,Legion Gaming 237,Lenovo,Gaming,143900.0,23.0,4.3,23,"Lenovo Legion Gaming 237 gaming with modern design, reliable performance and high quality.",,,Black
+588,Xbox Series S 284,Microsoft,Gaming,120800.0,24.0,4.9,77,"Microsoft Xbox Series S 284 gaming with modern design, reliable performance and high quality.",,,Black
+589,Nitro Gaming 187,Acer,Gaming,59300.0,20.0,4.2,66,"Acer Nitro Gaming 187 gaming with modern design, reliable performance and high quality.",,,White
+590,Xbox Series S 715,Microsoft,Gaming,44200.0,29.0,4.7,28,"Microsoft Xbox Series S 715 gaming with modern design, reliable performance and high quality.",,,Gray
+591,Nitro Gaming 271,Acer,Gaming,85100.0,24.0,4.9,80,"Acer Nitro Gaming 271 gaming with modern design, reliable performance and high quality.",,,Black
+592,Xbox Series S 494,Microsoft,Gaming,42000.0,11.0,3.7,71,"Microsoft Xbox Series S 494 gaming with modern design, reliable performance and high quality.",,,Gray
+593,Nitro Gaming 946,Acer,Gaming,45600.0,10.0,4.4,65,"Acer Nitro Gaming 946 gaming with modern design, reliable performance and high quality.",,,Gray
+594,Legion Gaming 998,Lenovo,Gaming,123800.0,8.0,4.3,16,"Lenovo Legion Gaming 998 gaming with modern design, reliable performance and high quality.",,,Silver
+595,Nitro Gaming 717,Acer,Gaming,125400.0,29.0,4.7,91,"Acer Nitro Gaming 717 gaming with modern design, reliable performance and high quality.",,,Silver
+596,Legion Gaming 479,Lenovo,Gaming,23800.0,18.0,4.5,34,"Lenovo Legion Gaming 479 gaming with modern design, reliable performance and high quality.",,,Silver
+597,ROG Gaming 703,Asus,Gaming,132900.0,9.0,3.6,37,"Asus ROG Gaming 703 gaming with modern design, reliable performance and high quality.",,,Silver
+598,Xbox Series X 390,Microsoft,Gaming,137500.0,18.0,4.8,37,"Microsoft Xbox Series X 390 gaming with modern design, reliable performance and high quality.",,,White
+599,PlayStation 5 691,Sony,Gaming,122000.0,5.0,3.7,53,"Sony PlayStation 5 691 gaming with modern design, reliable performance and high quality.",,,White
+600,Nitro Gaming 518,Acer,Gaming,89100.0,18.0,3.7,88,"Acer Nitro Gaming 518 gaming with modern design, reliable performance and high quality.",,,Gray
+601,Nintendo Switch 975,Nintendo,Gaming,124700.0,16.0,4.1,83,"Nintendo Nintendo Switch 975 gaming with modern design, reliable performance and high quality.",,,Blue
+602,Nitro Gaming 873,Acer,Gaming,56700.0,30.0,4.1,76,"Acer Nitro Gaming 873 gaming with modern design, reliable performance and high quality.",,,Silver
+603,Xbox Series S 672,Microsoft,Gaming,128600.0,14.0,4.2,78,"Microsoft Xbox Series S 672 gaming with modern design, reliable performance and high quality.",,,Blue
+604,Nitro Gaming 853,Acer,Gaming,43200.0,26.0,4.8,20,"Acer Nitro Gaming 853 gaming with modern design, reliable performance and high quality.",,,White
+605,ROG Gaming 202,Asus,Gaming,58900.0,30.0,4.3,48,"Asus ROG Gaming 202 gaming with modern design, reliable performance and high quality.",,,Gray
+606,Legion Gaming 264,Lenovo,Gaming,94600.0,5.0,4.9,16,"Lenovo Legion Gaming 264 gaming with modern design, reliable performance and high quality.",,,White
+607,ROG Gaming 190,Asus,Gaming,28100.0,16.0,3.9,15,"Asus ROG Gaming 190 gaming with modern design, reliable performance and high quality.",,,Gray
+608,PlayStation 4 510,Sony,Gaming,140700.0,14.0,4.5,96,"Sony PlayStation 4 510 gaming with modern design, reliable performance and high quality.",,,Gray
+609,PlayStation 5 755,Sony,Gaming,116200.0,11.0,4.2,89,"Sony PlayStation 5 755 gaming with modern design, reliable performance and high quality.",,,Gray
+610,Nintendo Switch 134,Nintendo,Gaming,137700.0,27.0,4.3,34,"Nintendo Nintendo Switch 134 gaming with modern design, reliable performance and high quality.",,,Gray
+611,Xbox Series X 468,Microsoft,Gaming,63900.0,10.0,4.5,16,"Microsoft Xbox Series X 468 gaming with modern design, reliable performance and high quality.",,,Blue
+612,ROG Gaming 785,Asus,Gaming,95900.0,11.0,4.1,71,"Asus ROG Gaming 785 gaming with modern design, reliable performance and high quality.",,,Black
+613,Nitro Gaming 192,Acer,Gaming,127500.0,22.0,3.9,79,"Acer Nitro Gaming 192 gaming with modern design, reliable performance and high quality.",,,Blue
+614,Nintendo Switch 331,Nintendo,Gaming,139100.0,19.0,4.9,56,"Nintendo Nintendo Switch 331 gaming with modern design, reliable performance and high quality.",,,Gray
+615,PlayStation 4 279,Sony,Gaming,98300.0,22.0,4.3,14,"Sony PlayStation 4 279 gaming with modern design, reliable performance and high quality.",,,Gray
+616,Nintendo Switch 219,Nintendo,Gaming,120100.0,22.0,4.9,78,"Nintendo Nintendo Switch 219 gaming with modern design, reliable performance and high quality.",,,Blue
+617,Nitro Gaming 486,Acer,Gaming,130300.0,12.0,4.2,48,"Acer Nitro Gaming 486 gaming with modern design, reliable performance and high quality.",,,Silver
+618,Nitro Gaming 700,Acer,Gaming,20600.0,13.0,4.2,13,"Acer Nitro Gaming 700 gaming with modern design, reliable performance and high quality.",,,Silver
+619,Nitro Gaming 793,Acer,Gaming,62000.0,18.0,4.7,50,"Acer Nitro Gaming 793 gaming with modern design, reliable performance and high quality.",,,Gray
+620,Legion Gaming 817,Lenovo,Gaming,68900.0,7.0,3.9,56,"Lenovo Legion Gaming 817 gaming with modern design, reliable performance and high quality.",,,Blue
+621,PlayStation 5 587,Sony,Gaming,79200.0,23.0,4.0,39,"Sony PlayStation 5 587 gaming with modern design, reliable performance and high quality.",,,White
+622,Nitro Gaming 610,Acer,Gaming,55800.0,12.0,3.9,38,"Acer Nitro Gaming 610 gaming with modern design, reliable performance and high quality.",,,White
+623,Xbox Series X 954,Microsoft,Gaming,66100.0,16.0,4.8,24,"Microsoft Xbox Series X 954 gaming with modern design, reliable performance and high quality.",,,Black
+624,PlayStation 5 792,Sony,Gaming,115800.0,29.0,4.4,74,"Sony PlayStation 5 792 gaming with modern design, reliable performance and high quality.",,,Black
+625,ROG Gaming 735,Asus,Gaming,79500.0,23.0,4.2,40,"Asus ROG Gaming 735 gaming with modern design, reliable performance and high quality.",,,Silver
+626,Xbox Series S 507,Microsoft,Gaming,60400.0,9.0,4.6,11,"Microsoft Xbox Series S 507 gaming with modern design, reliable performance and high quality.",,,Gray
+627,ROG Gaming 653,Asus,Gaming,21600.0,17.0,4.3,92,"Asus ROG Gaming 653 gaming with modern design, reliable performance and high quality.",,,White
+628,ROG Gaming 815,Asus,Gaming,121100.0,27.0,4.2,6,"Asus ROG Gaming 815 gaming with modern design, reliable performance and high quality.",,,Black
+629,Nitro Gaming 488,Acer,Gaming,133900.0,16.0,3.7,83,"Acer Nitro Gaming 488 gaming with modern design, reliable performance and high quality.",,,Blue
+630,Xbox Series S 342,Microsoft,Gaming,70100.0,24.0,4.2,48,"Microsoft Xbox Series S 342 gaming with modern design, reliable performance and high quality.",,,Blue
+631,Xbox Series S 534,Microsoft,Gaming,58100.0,29.0,4.1,52,"Microsoft Xbox Series S 534 gaming with modern design, reliable performance and high quality.",,,Blue
+632,ROG Gaming 561,Asus,Gaming,51800.0,23.0,4.4,92,"Asus ROG Gaming 561 gaming with modern design, reliable performance and high quality.",,,White
+633,PlayStation 4 923,Sony,Gaming,63200.0,17.0,4.3,30,"Sony PlayStation 4 923 gaming with modern design, reliable performance and high quality.",,,White
+634,Nitro Gaming 584,Acer,Gaming,16900.0,20.0,3.8,22,"Acer Nitro Gaming 584 gaming with modern design, reliable performance and high quality.",,,Gray
+635,Legion Gaming 904,Lenovo,Gaming,114600.0,22.0,4.0,77,"Lenovo Legion Gaming 904 gaming with modern design, reliable performance and high quality.",,,Black
+636,ROG Gaming 807,Asus,Gaming,48400.0,13.0,3.6,65,"Asus ROG Gaming 807 gaming with modern design, reliable performance and high quality.",,,Black
+637,ROG Gaming 366,Asus,Gaming,88900.0,22.0,4.0,37,"Asus ROG Gaming 366 gaming with modern design, reliable performance and high quality.",,,Blue
+638,PlayStation 4 224,Sony,Gaming,86900.0,24.0,4.8,30,"Sony PlayStation 4 224 gaming with modern design, reliable performance and high quality.",,,Gray
+639,Legion Gaming 899,Lenovo,Gaming,73200.0,26.0,4.0,70,"Lenovo Legion Gaming 899 gaming with modern design, reliable performance and high quality.",,,Silver
+640,Nitro Gaming 180,Acer,Gaming,93000.0,19.0,4.4,85,"Acer Nitro Gaming 180 gaming with modern design, reliable performance and high quality.",,,White
+641,Galaxy Cable 531,Samsung,Accessories,16600.0,17.0,4.4,14,"Samsung Galaxy Cable 531 accessories with modern design, reliable performance and high quality.",,,Black
+642,Galaxy Cable 333,Samsung,Accessories,8500.0,14.0,4.0,95,"Samsung Galaxy Cable 333 accessories with modern design, reliable performance and high quality.",,,Blue
+643,Nano Charger 377,Anker,Accessories,23200.0,16.0,4.2,100,"Anker Nano Charger 377 accessories with modern design, reliable performance and high quality.",,,Gray
+644,Nano Charger 523,Anker,Accessories,4700.0,5.0,3.8,21,"Anker Nano Charger 523 accessories with modern design, reliable performance and high quality.",,,White
+645,Keyboard 861,Logitech,Accessories,18400.0,11.0,4.6,26,"Logitech Keyboard 861 accessories with modern design, reliable performance and high quality.",,,Silver
+646,AirTag 165,Apple,Accessories,24400.0,22.0,4.8,11,"Apple AirTag 165 accessories with modern design, reliable performance and high quality.",,,Black
+647,Charging Cable 206,Boat,Accessories,7200.0,7.0,4.4,88,"Boat Charging Cable 206 accessories with modern design, reliable performance and high quality.",,,Silver
+648,Portable Speaker 353,JBL,Accessories,19300.0,25.0,3.9,21,"JBL Portable Speaker 353 accessories with modern design, reliable performance and high quality.",,,White
+649,PowerCore 129,Anker,Accessories,1300.0,15.0,4.5,65,"Anker PowerCore 129 accessories with modern design, reliable performance and high quality.",,,Silver
+650,Nano Charger 661,Anker,Accessories,11800.0,27.0,3.7,74,"Anker Nano Charger 661 accessories with modern design, reliable performance and high quality.",,,White
+651,Nano Charger 746,Anker,Accessories,19600.0,23.0,4.5,60,"Anker Nano Charger 746 accessories with modern design, reliable performance and high quality.",,,Gray
+652,Keyboard 455,Logitech,Accessories,12800.0,30.0,4.3,16,"Logitech Keyboard 455 accessories with modern design, reliable performance and high quality.",,,Silver
+653,Portable Speaker 522,JBL,Accessories,7100.0,5.0,3.7,5,"JBL Portable Speaker 522 accessories with modern design, reliable performance and high quality.",,,Gray
+654,Galaxy Cable 393,Samsung,Accessories,12500.0,27.0,4.3,67,"Samsung Galaxy Cable 393 accessories with modern design, reliable performance and high quality.",,,Silver
+655,Portable Speaker 884,JBL,Accessories,11500.0,24.0,4.7,34,"JBL Portable Speaker 884 accessories with modern design, reliable performance and high quality.",,,Black
+656,Nano Charger 293,Anker,Accessories,11000.0,18.0,4.8,55,"Anker Nano Charger 293 accessories with modern design, reliable performance and high quality.",,,White
+657,Galaxy Cable 948,Samsung,Accessories,10100.0,7.0,3.8,59,"Samsung Galaxy Cable 948 accessories with modern design, reliable performance and high quality.",,,White
+658,Nano Charger 391,Anker,Accessories,17100.0,30.0,4.6,39,"Anker Nano Charger 391 accessories with modern design, reliable performance and high quality.",,,Silver
+659,Galaxy Charger 286,Samsung,Accessories,3900.0,25.0,3.9,63,"Samsung Galaxy Charger 286 accessories with modern design, reliable performance and high quality.",,,Gray
+660,Power Bank 817,Boat,Accessories,16400.0,15.0,4.2,7,"Boat Power Bank 817 accessories with modern design, reliable performance and high quality.",,,White
+661,USB-C Cable 122,Apple,Accessories,5200.0,14.0,5.0,39,"Apple USB-C Cable 122 accessories with modern design, reliable performance and high quality.",,,White
+662,Keyboard 844,Logitech,Accessories,700.0,9.0,3.8,6,"Logitech Keyboard 844 accessories with modern design, reliable performance and high quality.",,,Silver
+663,Galaxy Cable 530,Samsung,Accessories,8400.0,20.0,4.7,52,"Samsung Galaxy Cable 530 accessories with modern design, reliable performance and high quality.",,,Silver
+664,Wireless Mouse 438,Logitech,Accessories,2500.0,9.0,4.8,12,"Logitech Wireless Mouse 438 accessories with modern design, reliable performance and high quality.",,,Blue
+665,Charging Cable 656,Boat,Accessories,12500.0,13.0,3.8,53,"Boat Charging Cable 656 accessories with modern design, reliable performance and high quality.",,,Black
+666,USB-C Cable 354,Apple,Accessories,10300.0,19.0,4.7,36,"Apple USB-C Cable 354 accessories with modern design, reliable performance and high quality.",,,Black
+667,Galaxy Cable 852,Samsung,Accessories,20200.0,26.0,3.6,31,"Samsung Galaxy Cable 852 accessories with modern design, reliable performance and high quality.",,,Silver
+668,Power Bank 430,Boat,Accessories,4500.0,6.0,4.4,100,"Boat Power Bank 430 accessories with modern design, reliable performance and high quality.",,,Gray
+669,PowerCore 359,Anker,Accessories,12800.0,11.0,4.5,51,"Anker PowerCore 359 accessories with modern design, reliable performance and high quality.",,,Black
+670,Wireless Mouse 215,Logitech,Accessories,6500.0,15.0,4.4,6,"Logitech Wireless Mouse 215 accessories with modern design, reliable performance and high quality.",,,White
+671,Portable Speaker 505,JBL,Accessories,20700.0,6.0,3.9,79,"JBL Portable Speaker 505 accessories with modern design, reliable performance and high quality.",,,Silver
+672,Wireless Mouse 480,Logitech,Accessories,20200.0,10.0,3.6,68,"Logitech Wireless Mouse 480 accessories with modern design, reliable performance and high quality.",,,Black
+673,Keyboard 877,Logitech,Accessories,16500.0,16.0,3.6,87,"Logitech Keyboard 877 accessories with modern design, reliable performance and high quality.",,,White
+674,Wireless Mouse 228,Logitech,Accessories,12900.0,22.0,3.8,87,"Logitech Wireless Mouse 228 accessories with modern design, reliable performance and high quality.",,,Blue
+675,Charging Cable 121,Boat,Accessories,18100.0,28.0,4.1,22,"Boat Charging Cable 121 accessories with modern design, reliable performance and high quality.",,,Blue
+676,MagSafe 823,Apple,Accessories,11700.0,22.0,4.3,94,"Apple MagSafe 823 accessories with modern design, reliable performance and high quality.",,,Silver
+677,Galaxy Charger 656,Samsung,Accessories,9400.0,19.0,4.0,40,"Samsung Galaxy Charger 656 accessories with modern design, reliable performance and high quality.",,,Gray
+678,PowerCore 170,Anker,Accessories,14000.0,14.0,3.7,38,"Anker PowerCore 170 accessories with modern design, reliable performance and high quality.",,,Gray
+679,Portable Speaker 100,JBL,Accessories,20300.0,17.0,4.5,98,"JBL Portable Speaker 100 accessories with modern design, reliable performance and high quality.",,,White
+680,USB-C Cable 977,Apple,Accessories,9800.0,12.0,4.7,46,"Apple USB-C Cable 977 accessories with modern design, reliable performance and high quality.",,,Black
+681,Keyboard 294,Logitech,Accessories,13900.0,29.0,4.5,75,"Logitech Keyboard 294 accessories with modern design, reliable performance and high quality.",,,White
+682,Nano Charger 430,Anker,Accessories,10900.0,8.0,4.5,17,"Anker Nano Charger 430 accessories with modern design, reliable performance and high quality.",,,Gray
+683,Wireless Mouse 144,Logitech,Accessories,21800.0,10.0,4.9,9,"Logitech Wireless Mouse 144 accessories with modern design, reliable performance and high quality.",,,White
+684,MagSafe 296,Apple,Accessories,3000.0,25.0,3.5,54,"Apple MagSafe 296 accessories with modern design, reliable performance and high quality.",,,Silver
+685,Nano Charger 150,Anker,Accessories,9800.0,27.0,3.8,14,"Anker Nano Charger 150 accessories with modern design, reliable performance and high quality.",,,Black
+686,Galaxy Cable 952,Samsung,Accessories,2500.0,25.0,4.2,12,"Samsung Galaxy Cable 952 accessories with modern design, reliable performance and high quality.",,,Blue
+687,Nano Charger 941,Anker,Accessories,9900.0,6.0,4.7,83,"Anker Nano Charger 941 accessories with modern design, reliable performance and high quality.",,,Blue
+688,PowerCore 851,Anker,Accessories,2300.0,7.0,4.8,32,"Anker PowerCore 851 accessories with modern design, reliable performance and high quality.",,,Gray
+689,AirTag 842,Apple,Accessories,6400.0,11.0,4.3,29,"Apple AirTag 842 accessories with modern design, reliable performance and high quality.",,,Gray
+690,Wireless Mouse 683,Logitech,Accessories,16500.0,22.0,4.9,100,"Logitech Wireless Mouse 683 accessories with modern design, reliable performance and high quality.",,,Gray
+691,Charging Cable 884,Boat,Accessories,16800.0,26.0,4.4,63,"Boat Charging Cable 884 accessories with modern design, reliable performance and high quality.",,,Silver
+692,AirTag 911,Apple,Accessories,5100.0,21.0,4.3,48,"Apple AirTag 911 accessories with modern design, reliable performance and high quality.",,,White
+693,Nano Charger 460,Anker,Accessories,23600.0,15.0,4.0,52,"Anker Nano Charger 460 accessories with modern design, reliable performance and high quality.",,,Silver
+694,Keyboard 945,Logitech,Accessories,19000.0,12.0,4.0,77,"Logitech Keyboard 945 accessories with modern design, reliable performance and high quality.",,,Gray
+695,Galaxy Cable 884,Samsung,Accessories,14500.0,13.0,4.9,51,"Samsung Galaxy Cable 884 accessories with modern design, reliable performance and high quality.",,,Silver
+696,Power Bank 100,Boat,Accessories,19000.0,14.0,3.6,81,"Boat Power Bank 100 accessories with modern design, reliable performance and high quality.",,,Black
+697,PowerCore 409,Anker,Accessories,600.0,12.0,4.0,32,"Anker PowerCore 409 accessories with modern design, reliable performance and high quality.",,,Blue
+698,USB-C Cable 942,Apple,Accessories,7500.0,21.0,4.9,76,"Apple USB-C Cable 942 accessories with modern design, reliable performance and high quality.",,,Gray
+699,PowerCore 196,Anker,Accessories,1400.0,9.0,4.2,22,"Anker PowerCore 196 accessories with modern design, reliable performance and high quality.",,,Blue
+700,Portable Speaker 338,JBL,Accessories,7000.0,7.0,4.7,78,"JBL Portable Speaker 338 accessories with modern design, reliable performance and high quality.",,,Silver
+701,USB-C Cable 432,Apple,Accessories,20700.0,20.0,4.2,93,"Apple USB-C Cable 432 accessories with modern design, reliable performance and high quality.",,,Gray
+702,USB-C Cable 757,Apple,Accessories,8100.0,30.0,3.6,78,"Apple USB-C Cable 757 accessories with modern design, reliable performance and high quality.",,,Silver
+703,AirTag 889,Apple,Accessories,9000.0,18.0,4.0,58,"Apple AirTag 889 accessories with modern design, reliable performance and high quality.",,,Black
+704,Galaxy Charger 749,Samsung,Accessories,20400.0,6.0,4.4,44,"Samsung Galaxy Charger 749 accessories with modern design, reliable performance and high quality.",,,Gray
+705,MagSafe 652,Apple,Accessories,14900.0,21.0,3.7,94,"Apple MagSafe 652 accessories with modern design, reliable performance and high quality.",,,White
+706,Galaxy Charger 789,Samsung,Accessories,19200.0,19.0,5.0,81,"Samsung Galaxy Charger 789 accessories with modern design, reliable performance and high quality.",,,Gray
+707,PowerCore 327,Anker,Accessories,11500.0,17.0,3.9,23,"Anker PowerCore 327 accessories with modern design, reliable performance and high quality.",,,White
+708,Portable Speaker 587,JBL,Accessories,15100.0,22.0,4.6,56,"JBL Portable Speaker 587 accessories with modern design, reliable performance and high quality.",,,Blue
+709,MagSafe 613,Apple,Accessories,11600.0,9.0,4.7,22,"Apple MagSafe 613 accessories with modern design, reliable performance and high quality.",,,Silver
+710,PowerCore 599,Anker,Accessories,10600.0,11.0,4.5,76,"Anker PowerCore 599 accessories with modern design, reliable performance and high quality.",,,Gray
+711,Wireless Mouse 348,Logitech,Accessories,2300.0,18.0,3.9,46,"Logitech Wireless Mouse 348 accessories with modern design, reliable performance and high quality.",,,Gray
+712,AirTag 787,Apple,Accessories,11000.0,16.0,4.1,29,"Apple AirTag 787 accessories with modern design, reliable performance and high quality.",,,Blue
+713,Portable Speaker 888,JBL,Accessories,8300.0,16.0,3.8,83,"JBL Portable Speaker 888 accessories with modern design, reliable performance and high quality.",,,Silver
+714,PowerCore 551,Anker,Accessories,1600.0,12.0,4.9,30,"Anker PowerCore 551 accessories with modern design, reliable performance and high quality.",,,Blue
+715,Galaxy Charger 215,Samsung,Accessories,19400.0,24.0,3.6,23,"Samsung Galaxy Charger 215 accessories with modern design, reliable performance and high quality.",,,Blue
+716,MagSafe 810,Apple,Accessories,21000.0,19.0,3.7,65,"Apple MagSafe 810 accessories with modern design, reliable performance and high quality.",,,Black
+717,Portable Speaker 857,JBL,Accessories,14200.0,22.0,3.8,71,"JBL Portable Speaker 857 accessories with modern design, reliable performance and high quality.",,,Blue
+718,Nano Charger 737,Anker,Accessories,19100.0,27.0,5.0,94,"Anker Nano Charger 737 accessories with modern design, reliable performance and high quality.",,,Black
+719,Charging Cable 361,Boat,Accessories,4800.0,11.0,3.6,94,"Boat Charging Cable 361 accessories with modern design, reliable performance and high quality.",,,Gray
+720,Portable Speaker 576,JBL,Accessories,17200.0,7.0,4.9,54,"JBL Portable Speaker 576 accessories with modern design, reliable performance and high quality.",,,Blue
+721,MOBIUZ 985,BenQ,Monitor,19000.0,25.0,3.5,54,"BenQ MOBIUZ 985 monitor with modern design, reliable performance and high quality.",,,White
+722,Nitro 423,Acer,Monitor,57600.0,22.0,4.8,16,"Acer Nitro 423 monitor with modern design, reliable performance and high quality.",,,White
+723,UltraWide 674,LG,Monitor,80900.0,12.0,3.5,72,"LG UltraWide 674 monitor with modern design, reliable performance and high quality.",,,Blue
+724,SE Series 502,Dell,Monitor,84200.0,16.0,3.7,92,"Dell SE Series 502 monitor with modern design, reliable performance and high quality.",,,Blue
+725,SE Series 341,Dell,Monitor,59300.0,6.0,3.9,85,"Dell SE Series 341 monitor with modern design, reliable performance and high quality.",,,Blue
+726,Nitro 668,Acer,Monitor,36600.0,15.0,3.8,55,"Acer Nitro 668 monitor with modern design, reliable performance and high quality.",,,White
+727,Smart Monitor 633,Samsung,Monitor,77400.0,25.0,4.4,92,"Samsung Smart Monitor 633 monitor with modern design, reliable performance and high quality.",,,White
+728,Nitro 686,Acer,Monitor,23600.0,14.0,4.1,82,"Acer Nitro 686 monitor with modern design, reliable performance and high quality.",,,Blue
+729,Nitro 311,Acer,Monitor,74800.0,22.0,3.7,92,"Acer Nitro 311 monitor with modern design, reliable performance and high quality.",,,White
+730,UltraWide 805,LG,Monitor,80200.0,9.0,4.8,60,"LG UltraWide 805 monitor with modern design, reliable performance and high quality.",,,White
+731,GW Series 425,BenQ,Monitor,14900.0,28.0,4.3,20,"BenQ GW Series 425 monitor with modern design, reliable performance and high quality.",,,White
+732,UltraSharp 844,Dell,Monitor,11000.0,18.0,4.6,57,"Dell UltraSharp 844 monitor with modern design, reliable performance and high quality.",,,Blue
+733,Predator 255,Acer,Monitor,87700.0,9.0,3.8,28,"Acer Predator 255 monitor with modern design, reliable performance and high quality.",,,Black
+734,TUF Gaming 720,Asus,Monitor,66000.0,24.0,4.4,34,"Asus TUF Gaming 720 monitor with modern design, reliable performance and high quality.",,,White
+735,GW Series 467,BenQ,Monitor,16100.0,20.0,4.5,22,"BenQ GW Series 467 monitor with modern design, reliable performance and high quality.",,,Gray
+736,TUF Gaming 829,Asus,Monitor,74500.0,17.0,4.1,67,"Asus TUF Gaming 829 monitor with modern design, reliable performance and high quality.",,,Silver
+737,UltraGear 297,LG,Monitor,31100.0,29.0,3.5,6,"LG UltraGear 297 monitor with modern design, reliable performance and high quality.",,,Blue
+738,Nitro 860,Acer,Monitor,76700.0,29.0,5.0,31,"Acer Nitro 860 monitor with modern design, reliable performance and high quality.",,,Black
+739,UltraWide 987,LG,Monitor,71100.0,15.0,4.2,63,"LG UltraWide 987 monitor with modern design, reliable performance and high quality.",,,White
+740,Predator 894,Acer,Monitor,12200.0,17.0,4.4,97,"Acer Predator 894 monitor with modern design, reliable performance and high quality.",,,Blue
+741,Nitro 633,Acer,Monitor,19100.0,6.0,4.2,36,"Acer Nitro 633 monitor with modern design, reliable performance and high quality.",,,Gray
+742,TUF Gaming 852,Asus,Monitor,12000.0,21.0,4.3,85,"Asus TUF Gaming 852 monitor with modern design, reliable performance and high quality.",,,Black
+743,UltraWide 550,LG,Monitor,48700.0,29.0,4.8,41,"LG UltraWide 550 monitor with modern design, reliable performance and high quality.",,,Silver
+744,UltraWide 401,LG,Monitor,70700.0,27.0,4.9,71,"LG UltraWide 401 monitor with modern design, reliable performance and high quality.",,,White
+745,Predator 192,Acer,Monitor,81900.0,10.0,4.3,79,"Acer Predator 192 monitor with modern design, reliable performance and high quality.",,,Gray
+746,UltraWide 523,LG,Monitor,41100.0,10.0,4.2,63,"LG UltraWide 523 monitor with modern design, reliable performance and high quality.",,,Gray
+747,GW Series 565,BenQ,Monitor,17200.0,27.0,3.9,88,"BenQ GW Series 565 monitor with modern design, reliable performance and high quality.",,,White
+748,GW Series 193,BenQ,Monitor,19600.0,25.0,4.6,51,"BenQ GW Series 193 monitor with modern design, reliable performance and high quality.",,,Black
+749,TUF Gaming 844,Asus,Monitor,89000.0,24.0,5.0,25,"Asus TUF Gaming 844 monitor with modern design, reliable performance and high quality.",,,Silver
+750,TUF Gaming 144,Asus,Monitor,86600.0,15.0,3.8,77,"Asus TUF Gaming 144 monitor with modern design, reliable performance and high quality.",,,White
+751,UltraGear 283,LG,Monitor,86700.0,18.0,4.6,44,"LG UltraGear 283 monitor with modern design, reliable performance and high quality.",,,Blue
+752,MOBIUZ 395,BenQ,Monitor,72100.0,9.0,3.8,30,"BenQ MOBIUZ 395 monitor with modern design, reliable performance and high quality.",,,Black
+753,TUF Gaming 112,Asus,Monitor,54900.0,20.0,4.2,74,"Asus TUF Gaming 112 monitor with modern design, reliable performance and high quality.",,,Black
+754,TUF Gaming 343,Asus,Monitor,30200.0,20.0,4.4,63,"Asus TUF Gaming 343 monitor with modern design, reliable performance and high quality.",,,Silver
+755,Nitro 715,Acer,Monitor,69400.0,22.0,3.5,40,"Acer Nitro 715 monitor with modern design, reliable performance and high quality.",,,Gray
+756,GW Series 150,BenQ,Monitor,26900.0,25.0,3.7,49,"BenQ GW Series 150 monitor with modern design, reliable performance and high quality.",,,Black
+757,UltraGear 783,LG,Monitor,67100.0,14.0,4.8,47,"LG UltraGear 783 monitor with modern design, reliable performance and high quality.",,,Black
+758,Odyssey 526,Samsung,Monitor,26200.0,14.0,3.7,83,"Samsung Odyssey 526 monitor with modern design, reliable performance and high quality.",,,Gray
+759,ROG Swift 566,Asus,Monitor,84700.0,6.0,4.4,16,"Asus ROG Swift 566 monitor with modern design, reliable performance and high quality.",,,Blue
+760,SE Series 488,Dell,Monitor,91900.0,18.0,3.6,75,"Dell SE Series 488 monitor with modern design, reliable performance and high quality.",,,Black
+761,SE Series 237,Dell,Monitor,20400.0,13.0,4.5,47,"Dell SE Series 237 monitor with modern design, reliable performance and high quality.",,,Gray
+762,Nitro 812,Acer,Monitor,29400.0,8.0,4.4,78,"Acer Nitro 812 monitor with modern design, reliable performance and high quality.",,,Gray
+763,Smart Monitor 841,Samsung,Monitor,78500.0,30.0,4.4,95,"Samsung Smart Monitor 841 monitor with modern design, reliable performance and high quality.",,,Blue
+764,Predator 365,Acer,Monitor,61800.0,24.0,4.4,50,"Acer Predator 365 monitor with modern design, reliable performance and high quality.",,,White
+765,TUF Gaming 632,Asus,Monitor,82600.0,20.0,4.4,28,"Asus TUF Gaming 632 monitor with modern design, reliable performance and high quality.",,,Gray
+766,UltraWide 298,LG,Monitor,8100.0,19.0,3.7,85,"LG UltraWide 298 monitor with modern design, reliable performance and high quality.",,,Black
+767,GW Series 918,BenQ,Monitor,71000.0,18.0,5.0,10,"BenQ GW Series 918 monitor with modern design, reliable performance and high quality.",,,Blue
+768,UltraSharp 111,Dell,Monitor,73500.0,14.0,3.8,37,"Dell UltraSharp 111 monitor with modern design, reliable performance and high quality.",,,Black
+769,SE Series 618,Dell,Monitor,64300.0,5.0,4.0,19,"Dell SE Series 618 monitor with modern design, reliable performance and high quality.",,,Blue
+770,SE Series 841,Dell,Monitor,66200.0,5.0,4.4,27,"Dell SE Series 841 monitor with modern design, reliable performance and high quality.",,,White
+771,SE Series 788,Dell,Monitor,57000.0,30.0,4.9,9,"Dell SE Series 788 monitor with modern design, reliable performance and high quality.",,,White
+772,Nitro 742,Acer,Monitor,55100.0,22.0,4.8,47,"Acer Nitro 742 monitor with modern design, reliable performance and high quality.",,,Silver
+773,Nitro 955,Acer,Monitor,61300.0,28.0,3.9,91,"Acer Nitro 955 monitor with modern design, reliable performance and high quality.",,,Blue
+774,ROG Swift 313,Asus,Monitor,67100.0,30.0,4.5,50,"Asus ROG Swift 313 monitor with modern design, reliable performance and high quality.",,,Black
+775,UltraWide 960,LG,Monitor,11100.0,17.0,4.0,85,"LG UltraWide 960 monitor with modern design, reliable performance and high quality.",,,Gray
+776,UltraWide 291,LG,Monitor,68900.0,30.0,3.7,44,"LG UltraWide 291 monitor with modern design, reliable performance and high quality.",,,Blue
+777,GW Series 378,BenQ,Monitor,50300.0,12.0,3.6,52,"BenQ GW Series 378 monitor with modern design, reliable performance and high quality.",,,Silver
+778,UltraSharp 637,Dell,Monitor,38900.0,16.0,3.8,9,"Dell UltraSharp 637 monitor with modern design, reliable performance and high quality.",,,White
+779,Smart Monitor 618,Samsung,Monitor,10500.0,21.0,4.7,24,"Samsung Smart Monitor 618 monitor with modern design, reliable performance and high quality.",,,White
+780,SE Series 850,Dell,Monitor,97400.0,29.0,4.3,46,"Dell SE Series 850 monitor with modern design, reliable performance and high quality.",,,White
+781,Odyssey 310,Samsung,Monitor,82100.0,17.0,3.6,96,"Samsung Odyssey 310 monitor with modern design, reliable performance and high quality.",,,Gray
+782,Odyssey 418,Samsung,Monitor,12500.0,24.0,4.5,16,"Samsung Odyssey 418 monitor with modern design, reliable performance and high quality.",,,Blue
+783,Nitro 205,Acer,Monitor,61300.0,28.0,4.6,44,"Acer Nitro 205 monitor with modern design, reliable performance and high quality.",,,Black
+784,TUF Gaming 754,Asus,Monitor,99300.0,11.0,3.8,29,"Asus TUF Gaming 754 monitor with modern design, reliable performance and high quality.",,,Blue
+785,SE Series 891,Dell,Monitor,53100.0,13.0,4.5,24,"Dell SE Series 891 monitor with modern design, reliable performance and high quality.",,,White
+786,UltraSharp 115,Dell,Monitor,71700.0,8.0,4.3,31,"Dell UltraSharp 115 monitor with modern design, reliable performance and high quality.",,,Gray
+787,SE Series 377,Dell,Monitor,22400.0,30.0,4.9,41,"Dell SE Series 377 monitor with modern design, reliable performance and high quality.",,,Gray
+788,UltraGear 172,LG,Monitor,39800.0,15.0,4.4,74,"LG UltraGear 172 monitor with modern design, reliable performance and high quality.",,,Silver
+789,Odyssey 129,Samsung,Monitor,56200.0,6.0,4.9,18,"Samsung Odyssey 129 monitor with modern design, reliable performance and high quality.",,,Silver
+790,Odyssey 536,Samsung,Monitor,48100.0,24.0,3.8,80,"Samsung Odyssey 536 monitor with modern design, reliable performance and high quality.",,,Silver
+791,TUF Gaming 419,Asus,Monitor,42000.0,27.0,4.7,90,"Asus TUF Gaming 419 monitor with modern design, reliable performance and high quality.",,,Gray
+792,Smart Monitor 681,Samsung,Monitor,21400.0,30.0,3.6,94,"Samsung Smart Monitor 681 monitor with modern design, reliable performance and high quality.",,,Silver
+793,Smart Monitor 417,Samsung,Monitor,78000.0,29.0,4.5,64,"Samsung Smart Monitor 417 monitor with modern design, reliable performance and high quality.",,,Silver
+794,UltraGear 247,LG,Monitor,96100.0,13.0,4.8,51,"LG UltraGear 247 monitor with modern design, reliable performance and high quality.",,,Silver
+795,UltraWide 907,LG,Monitor,96100.0,19.0,4.8,67,"LG UltraWide 907 monitor with modern design, reliable performance and high quality.",,,Black
+796,Smart Monitor 215,Samsung,Monitor,43900.0,10.0,4.2,41,"Samsung Smart Monitor 215 monitor with modern design, reliable performance and high quality.",,,Blue
+797,ROG Swift 620,Asus,Monitor,18500.0,27.0,4.1,18,"Asus ROG Swift 620 monitor with modern design, reliable performance and high quality.",,,Blue
+798,ROG Swift 911,Asus,Monitor,38900.0,17.0,4.3,80,"Asus ROG Swift 911 monitor with modern design, reliable performance and high quality.",,,Silver
+799,UltraGear 661,LG,Monitor,24200.0,17.0,5.0,13,"LG UltraGear 661 monitor with modern design, reliable performance and high quality.",,,Blue
+800,UltraWide 903,LG,Monitor,52500.0,15.0,4.4,74,"LG UltraWide 903 monitor with modern design, reliable performance and high quality.",,,White

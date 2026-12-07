@@ -1,0 +1,466 @@
+intent,text
+category_search,I want a gaming product
+price_search,show me the price
+brand_search,find Samsung products
+goodbye,okay bye
+best_product,find the best rated phone
+product_search,find some products for me
+recommend_product,recommend something for me
+greeting,hi I need some help
+goodbye,bye for now
+product_filter,I need a smartphone below 30000
+cancel_order,can I cancel my order
+price_search,how much is this product
+add_to_cart,add that product to my cart
+best_product,which product is best
+compare_products,compare these items
+best_product,what is the best phone
+greeting,good night
+order_status,check package status
+cancel_order,please cancel the order
+price_search,tell me how much it costs
+greeting,hi
+compare_products,compare the laptops
+product_search,what products do you have
+order_status,where is my shipment
+price_search,how much does this cost
+product_filter,find watches under 15000
+cart_total,what is the total cost
+goodbye,I am done
+product_filter,show products cheaper than 15000
+product_details,tell me about this product
+category_search,show gaming products
+view_cart,view shopping cart
+cancel_order,I want to cancel my purchase
+goodbye,see you soon
+product_search,show your products
+brand_search,find Realme phones
+best_product,which phone has the best rating
+goodbye,see you next time
+brand_search,find Apple products
+order_status,is my order shipped
+product_filter,show smartphones under 25000
+add_to_cart,add this item to cart
+view_cart,show cart items
+best_product,show me the best rated phone
+add_to_cart,add this product to shopping cart
+compare_products,compare Samsung and Apple
+help,I need help using the chatbot
+product_filter,show products cheaper than 20000
+cart_total,how much do all these items cost
+help,how do I use this chatbot
+best_product,which product is rated highest
+compare_products,compare two phones
+goodbye,thanks goodbye
+cart_total,calculate the total
+view_cart,show the items I selected
+brand_search,I want Apple products
+cancel_order,cancel the purchase for me
+best_product,find the best rated laptop
+remove_from_cart,remove that item
+best_product,show the top rated phone
+compare_products,compare the phones
+cancel_order,cancel my purchase
+view_cart,show everything in my cart
+remove_from_cart,I want to remove this product
+cart_total,what is my shopping total
+compare_products,compare Apple and Samsung
+place_order,buy my cart items
+product_search,show available products
+place_order,buy everything in my cart
+remove_from_cart,remove that product
+product_search,I want to browse products
+best_product,which laptop is rated highest
+help,give me some help
+product_details,tell me about Galaxy 769
+greeting,hey shop assistant
+greeting,hello I need help
+best_product,which phone has the highest rating
+view_cart,open my shopping cart
+recommend_product,what phone do you recommend
+place_order,place the order now
+product_filter,I need a phone less than 25000
+cart_total,how much is everything in the cart
+greeting,hi assistant
+view_cart,display my shopping cart
+brand_search,find OnePlus products
+remove_from_cart,remove it from cart
+product_details,give me more information
+goodbye,talk to you later
+goodbye,bye shopassist
+cart_total,calculate the amount
+best_product,show the top product
+product_filter,laptops under 60000
+view_cart,display cart contents
+category_search,show headphones
+goodbye,I am finished
+add_to_cart,add the product to my cart
+place_order,I want to place an order
+brand_search,show Oppo phones
+product_details,show Galaxy 769 details
+cart_total,tell me the cart amount
+cancel_order,delete my order
+product_filter,show products under 30000
+product_search,what do you sell
+price_search,what is the price of Galaxy 769
+place_order,place my order
+compare_products,compare Samsung and Redmi
+product_filter,find phones under 30000
+best_product,find the highest rated product
+order_status,check my delivery
+price_search,tell me the cost
+goodbye,I am leaving
+price_search,show product price
+compare_products,compare these two phones
+recommend_product,help me choose a laptop
+price_search,tell me its price
+cancel_order,cancel this order
+remove_from_cart,take this out of my cart
+compare_products,compare these two
+price_search,how much will this cost
+recommend_product,what should I buy
+cancel_order,cancel my order
+greeting,hello there
+add_to_cart,put this item in my cart
+category_search,show smartphones
+order_status,when will my package arrive
+view_cart,check my cart
+place_order,confirm my purchase
+help,what can I search for
+product_search,show me products available
+cancel_order,please stop my order
+recommend_product,recommend a good smartphone
+greeting,good morning
+place_order,complete my purchase
+product_details,give me product details
+add_to_cart,I want to buy this
+view_cart,I want to see my cart
+help,how do I shop here
+product_filter,I want a tablet below 30000
+cancel_order,I need to cancel my order
+cart_total,tell me my cart total
+product_filter,show smartphones below 20000
+greeting,hey there
+cancel_order,stop my order
+add_to_cart,add this to my cart
+place_order,order the items
+goodbye,have a nice day
+remove_from_cart,remove this from my cart
+add_to_cart,I want this product
+brand_search,show OnePlus products
+place_order,place the order
+best_product,which product has the highest rating
+cart_total,what is my cart value
+remove_from_cart,take this product out
+price_search,how much is this
+brand_search,find Xiaomi products
+place_order,finish my purchase
+order_status,has my package been shipped
+cart_total,how much do I need to pay
+add_to_cart,add the item
+brand_search,show Xiaomi phones
+compare_products,what is the difference between these products
+help,how does this work
+greeting,hey what can you do
+add_to_cart,add this product
+greeting,hello assistant
+cart_total,what do I have to pay
+recommend_product,suggest a laptop for me
+place_order,buy the items in my cart
+best_product,which phone is rated highest
+goodbye,have a good day
+best_product,which is the top rated laptop
+greeting,hello can you help me
+order_status,has my order been shipped
+product_search,I want to see your products
+goodbye,thanks that's all
+price_search,what is the product price
+product_filter,find a laptop less than 60000
+help,what are your features
+cancel_order,cancel my recent order
+remove_from_cart,remove the product
+cart_total,show the total amount
+help,tell me how this works
+cancel_order,I need to cancel this
+recommend_product,what would you recommend
+help,how can I use this
+product_search,what items can I purchase
+product_filter,phones cheaper than 20000
+remove_from_cart,please remove this product
+brand_search,show Realme phones
+brand_search,I want OnePlus phones
+cart_total,what is the total
+place_order,confirm the order
+product_filter,find phones below 15000
+category_search,find tablets
+place_order,purchase the items
+product_details,tell me more about this phone
+add_to_cart,put this in my cart
+product_search,show me what you have
+product_details,show me more details
+greeting,hi shopassist
+recommend_product,help me find a good product
+compare_products,compare Samsung and OnePlus
+order_status,where is my order
+place_order,I want to checkout
+cancel_order,I don't want the order anymore
+help,what can you help me with
+product_search,show me products
+remove_from_cart,I want to remove this
+recommend_product,suggest a good phone
+best_product,what is the highest rated product
+brand_search,show Xiaomi products
+price_search,give me the price
+order_status,where is my package now
+help,I need some help
+view_cart,what did I put in my cart
+greeting,hello shopassist
+product_details,what are the product specifications
+help,how can you help
+compare_products,compare these products for me
+goodbye,thanks bye
+compare_products,which is better between these products
+cart_total,calculate my cart total
+order_status,where is my package
+product_filter,laptops below 70000
+cart_total,what is the total amount
+greeting,hey
+compare_products,compare two laptops
+view_cart,check my shopping cart
+price_search,tell me the price
+place_order,I am ready to order
+remove_from_cart,delete this product from my cart
+remove_from_cart,please remove this item
+recommend_product,recommend a phone
+cart_total,show cart total
+remove_from_cart,remove this product from cart
+recommend_product,recommend something good
+brand_search,find Motorola phones
+recommend_product,suggest a smartphone
+add_to_cart,add this item to my cart
+price_search,what does this phone cost
+product_filter,products below 10000
+brand_search,find Sony headphones
+cart_total,how much is everything
+remove_from_cart,remove this item
+help,what can I ask you
+greeting,good afternoon
+help,how can you help me
+price_search,how much does Galaxy 769 cost
+brand_search,find OnePlus phones
+view_cart,what items are in my cart
+price_search,what price is this
+product_details,I want to know more about this
+remove_from_cart,delete this item from my cart
+product_details,what are the details
+view_cart,let me see my cart
+category_search,I want headphones
+remove_from_cart,remove the item
+view_cart,display my cart
+product_search,show your available items
+cart_total,what is my final amount
+product_search,what do you have for sale
+view_cart,open my cart
+cart_total,what will I have to pay
+category_search,I want a smartwatch
+best_product,what is your best rated product
+remove_from_cart,remove this item from my cart
+category_search,I need a tablet
+goodbye,talk later
+product_details,tell me the features
+add_to_cart,put this in cart
+compare_products,I want a product comparison
+add_to_cart,add Galaxy 769 to cart
+help,help me
+price_search,how much does this product cost
+order_status,where is my purchase
+order_status,what is happening with my order
+help,what commands can I use
+recommend_product,can you suggest a product
+product_filter,headphones below 10000
+add_to_cart,add the product
+order_status,track my package
+view_cart,open shopping cart
+goodbye,that's all
+category_search,I want smartphones
+product_filter,show tablets below 40000
+add_to_cart,buy this product
+remove_from_cart,delete this from cart
+recommend_product,help me choose a product
+product_search,give me some products
+view_cart,show cart contents
+help,can you help me
+remove_from_cart,delete this item
+price_search,tell me how much this costs
+place_order,complete checkout
+recommend_product,can you recommend a product
+place_order,proceed with my order
+best_product,which one has the highest rating
+view_cart,view my cart
+add_to_cart,add this to cart
+category_search,show laptops
+cancel_order,can you cancel the purchase
+product_details,what features does this product have
+price_search,what is the price of this
+best_product,which product has the best rating
+brand_search,find Samsung
+help,tell me what you can do
+order_status,check my order
+product_search,show me some products
+brand_search,show Redmi phones
+product_filter,show headphones under 5000
+cancel_order,cancel the order
+cart_total,what is the total price
+goodbye,goodbye shopassist
+compare_products,compare the two products
+product_search,I want to browse
+compare_products,I want to compare products
+category_search,show cameras
+product_filter,products below 5000
+add_to_cart,put that item in my cart
+remove_from_cart,take this item out of my cart
+help,what can you do
+brand_search,I want Samsung products
+remove_from_cart,take that out of my cart
+greeting,can you help me
+price_search,how expensive is this
+brand_search,find Oppo products
+cart_total,how much is my total bill
+greeting,good evening
+category_search,show me phones
+order_status,tell me about my delivery
+recommend_product,suggest a good laptop
+product_search,I want to shop
+place_order,buy the products in my cart
+product_search,show me products to buy
+cancel_order,I don't want my order
+recommend_product,which phone should I buy
+price_search,what is this item's price
+product_search,browse the products
+product_details,show product information
+category_search,I need a laptop
+brand_search,show Samsung phones
+category_search,I need headphones
+recommend_product,give me a product suggestion
+greeting,hi there
+order_status,show my delivery status
+product_filter,find laptops below 50000
+remove_from_cart,I changed my mind about this product
+product_filter,find laptops under 80000
+category_search,find laptops
+price_search,what does this item cost
+order_status,show order status
+place_order,complete my order
+cart_total,how much is my cart
+product_details,what are the details of this product
+view_cart,what products are in my cart
+view_cart,show my cart
+help,how do I find products
+greeting,how are you
+recommend_product,suggest something good
+cancel_order,I want to stop the order
+product_details,show specifications
+best_product,what is the top rated product
+product_search,what can I buy
+place_order,proceed to checkout
+brand_search,show Motorola products
+cancel_order,I changed my mind about the order
+view_cart,what have I added to cart
+product_search,let me browse products
+product_details,give me product specifications
+place_order,finish checkout
+place_order,I want to buy everything
+add_to_cart,put this product in my cart
+product_filter,find monitors under 30000
+greeting,hi can you help me
+product_search,show me some items
+best_product,show the highest rated product
+cancel_order,remove my order
+brand_search,show Sony products
+goodbye,I will come back later
+cancel_order,I don't want this order
+best_product,find the product with the best rating
+add_to_cart,add this for me
+product_details,show me the product details
+greeting,hey shopassist
+order_status,track my order
+brand_search,show Apple products
+product_search,show available items
+goodbye,see you
+compare_products,compare two products
+category_search,show mobile phones
+recommend_product,help me choose a phone
+category_search,show monitors
+cart_total,tell me the total cost
+greeting,hello
+order_status,check delivery status
+help,show me what I can do
+category_search,what headphones do you have
+best_product,which laptop has the highest rating
+greeting,hey I need something
+brand_search,show Apple phones
+category_search,find cameras
+view_cart,show cart
+compare_products,compare these products
+add_to_cart,I want to add this
+help,what can I ask
+category_search,show smartwatches
+add_to_cart,add it to cart
+category_search,find televisions
+product_filter,find something under 10000
+product_search,I want to see products
+compare_products,show me a comparison
+compare_products,compare Galaxy 769 and iPhone 614
+cart_total,calculate my shopping total
+product_details,give me information about this
+order_status,check my order status
+recommend_product,which product do you recommend
+goodbye,bye assistant
+view_cart,show the items in my cart
+best_product,show me the highest rated item
+help,explain how this works
+compare_products,how are these products different
+brand_search,show Samsung products
+category_search,show televisions
+remove_from_cart,I don't need this anymore
+category_search,show tablets
+cancel_order,please cancel my order
+goodbye,goodbye
+goodbye,that's enough
+help,what services do you provide
+cancel_order,I want to cancel my order
+product_details,what are the specifications
+category_search,show me mobile phones
+add_to_cart,I want to put this in my cart
+product_filter,show cameras below 50000
+brand_search,find Sony products
+product_filter,show phones below 20000
+compare_products,compare two smartphones
+order_status,what is my order status
+product_details,tell me everything about this product
+goodbye,see you later
+cart_total,what is my total bill
+price_search,show me how much it costs
+order_status,when will my order arrive
+add_to_cart,add this item
+category_search,find smartphones
+best_product,which laptop has the best rating
+place_order,checkout
+view_cart,what is in my cart
+place_order,confirm my order
+remove_from_cart,delete this product from cart
+recommend_product,give me a recommendation
+view_cart,show my shopping cart
+compare_products,compare these phones
+recommend_product,suggest a phone for me
+product_search,what items are available
+remove_from_cart,I don't want this product
+goodbye,goodbye for now
+product_filter,phones under 20000
+goodbye,bye
+price_search,what is the cost
+recommend_product,which laptop should I buy
+product_details,what are the features
+add_to_cart,I want to add this product
+help,I need assistance
+recommend_product,recommend a laptop
